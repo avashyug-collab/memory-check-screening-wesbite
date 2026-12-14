@@ -13,6 +13,9 @@ function showScreen(name) {
   document.querySelectorAll(".screen").forEach(function (screen) {
     screen.hidden = screen.id !== "screen-" + name;
   });
+  document.querySelectorAll(".notice").forEach(function (n) {
+    n.hidden = true;
+  });
   window.scrollTo(0, 0);
 }
 
@@ -40,6 +43,12 @@ function goHome() {
   } else {
     showScreen("language");
   }
+}
+
+// Shows the "not ready yet" message on the current screen.
+function showNotReady(fromElement) {
+  const notice = fromElement.closest(".screen").querySelector(".notice");
+  if (notice) notice.hidden = false;
 }
 
 // ---------- Language screen ----------
@@ -82,25 +91,46 @@ document.getElementById("guest-btn").addEventListener("click", function () {
 
 // ---------- Test-choice screen ----------
 
-const notReady = document.getElementById("not-ready");
-
-// The tests and the "learn more" pages are not built yet.
-document.querySelectorAll(".test-box").forEach(function (box) {
+// The tests themselves are not built yet.
+document.querySelectorAll("#screen-tests .test-box").forEach(function (box) {
   box.addEventListener("click", function () {
-    notReady.hidden = false;
+    showNotReady(box);
   });
 });
 
 document.getElementById("learn-more-btn").addEventListener("click", function () {
-  notReady.hidden = false;
+  showScreen("about");
+});
+
+// ---------- Learn more pages ----------
+
+// Page 2 shows the same three boxes as the home page,
+// but here they open the page about each test.
+const aboutGrid = document.getElementById("about-test-grid");
+aboutGrid.innerHTML = document.querySelector("#screen-tests .test-grid").innerHTML;
+
+aboutGrid.querySelectorAll(".test-box").forEach(function (box) {
+  box.addEventListener("click", function () {
+    showScreen("about-" + box.dataset.test);
+  });
+});
+
+document.querySelectorAll(".take-test").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    // TODO: start the test named in btn.dataset.test
+    showNotReady(btn);
+  });
 });
 
 // ---------- Buttons used on several screens ----------
 
 document.querySelectorAll("[data-go]").forEach(function (btn) {
   btn.addEventListener("click", function () {
-    notReady.hidden = true;
-    if (btn.dataset.go === "home") goHome();
-    if (btn.dataset.go === "language") showScreen("language");
+    const target = btn.dataset.go;
+    if (target === "home") {
+      goHome();
+    } else {
+      showScreen(target);
+    }
   });
 });
