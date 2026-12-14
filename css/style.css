@@ -86,11 +86,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
   color: var(--muted);
 }
 
-/* ---------- Top bar with Home button ---------- */
+/* ---------- Top bar ----------
+   The Home button styles are kept for the pages still to come
+   (learn more, the tests, results). */
 
 .top-bar {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
   align-items: center;
   gap: 16px;
 }
