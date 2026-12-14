@@ -134,8 +134,10 @@
 
   <!-- ============================================================
        LEARN MORE PAGES
-       The text below is plain HTML, so you can edit it directly.
-       For now it is in English only.
+       The English text is written here so the page is easy to read and edit.
+       Every line has a data-text key, and the other languages are in
+       js/learn-more-text.js. If you change a sentence here, change the
+       matching "en" line in that file too.
        ============================================================ -->
 
   <!-- Page 2: About our tests -->
@@ -145,59 +147,60 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></svg>
         <span data-text="home">Home</span>
       </button>
+      <button class="link-btn" data-go="language" data-text="changeLanguage">Change language</button>
     </div>
 
-    <h1 class="title">About our tests</h1>
-    <p class="lead">Tap on any test to find out what it involves and how it works.</p>
+    <h1 class="title" data-text="aboutTitle">About our tests</h1>
+    <p class="lead" data-text="aboutLead">Tap on any test to find out what it involves and how it works.</p>
 
     <!-- The three boxes are copied in from the home page by app.js -->
     <div class="test-grid small" id="about-test-grid"></div>
 
     <div class="reading">
-      <h2>What is dementia?</h2>
-      <p>Dementia is the name for a group of conditions that affect memory, thinking and the ability to manage everyday life. It happens when cells in the brain become damaged and gradually stop working as they should. The most common cause is Alzheimer's disease, but there are others, such as vascular dementia, which is caused by reduced blood flow to the brain.</p>
-      <p>It is important to know that dementia is <strong>not</strong> a normal part of growing older. Occasionally forgetting a name and remembering it later is very common at any age. Regularly forgetting recent conversations, or finding it hard to manage tasks you have always done, is different and is worth checking.</p>
+      <h2 data-text="dementiaH">What is dementia?</h2>
+      <p data-text="dementiaP1">Dementia is the name for a group of conditions that affect memory, thinking and the ability to manage everyday life. It happens when cells in the brain become damaged and gradually stop working as they should. The most common cause is Alzheimer's disease, but there are others, such as vascular dementia, which is caused by reduced blood flow to the brain.</p>
+      <p><strong data-text="notNormal">Dementia is not a normal part of growing older.</strong> <span data-text="dementiaP2">Occasionally forgetting a name and remembering it later is very common at any age. Regularly forgetting recent conversations, or finding it hard to manage tasks you have always done, is different and is worth checking.</span></p>
 
       <div class="compare">
         <div class="compare-card normal">
-          <h3>A normal part of ageing</h3>
-          <p>Sometimes forgetting a name, but remembering it later.</p>
+          <h3 data-text="normalH">A normal part of ageing</h3>
+          <p data-text="normalP">Sometimes forgetting a name, but remembering it later.</p>
         </div>
         <div class="compare-card check">
-          <h3>Worth checking with a doctor</h3>
-          <p>Often forgetting recent conversations, or getting lost in familiar places.</p>
+          <h3 data-text="checkH">Worth checking with a doctor</h3>
+          <p data-text="checkP">Often forgetting recent conversations, or getting lost in familiar places.</p>
         </div>
       </div>
 
-      <h2>Why is it helpful to check early?</h2>
-      <p>Noticing changes early can make a real difference. Some causes of memory problems, such as low vitamin levels, thyroid problems or the side effects of certain medicines, can be treated and sometimes reversed. When the cause cannot be cured, finding it early still helps people to plan ahead, stay independent for longer and receive the right support.</p>
+      <h2 data-text="earlyH">Why is it helpful to check early?</h2>
+      <p data-text="earlyP">Noticing changes early can make a real difference. Some causes of memory problems, such as low vitamin levels, thyroid problems or the side effects of certain medicines, can be treated and sometimes reversed. When the cause cannot be cured, finding it early still helps people to plan ahead, stay independent for longer and receive the right support.</p>
 
-      <h2>What our three tests have in common</h2>
-      <p>All three tests on this website share the same key features:</p>
+      <h2 data-text="commonH">What our three tests have in common</h2>
+      <p data-text="commonIntro">All three tests on this website share the same key features:</p>
       <ul>
-        <li><strong>They are quick.</strong> Each test takes only between two and five minutes to complete.</li>
-        <li><strong>They are based on real tests.</strong> Each one is based on a check that doctors use around the world.</li>
-        <li><strong>They do not depend on reading.</strong> The tests use drawings, pictures, numbers and colours, so they work equally well in every language.</li>
-        <li><strong>They look at how you answer, not only what you answer.</strong> The website records details such as timing and pauses, which can reveal more than the final result alone.</li>
-        <li><strong>They are a guide, not a diagnosis.</strong> Only a doctor can diagnose dementia, so these tests are designed to help you decide whether to seek a check-up.</li>
+        <li><strong data-text="common1H">They are quick.</strong> <span data-text="common1">Each test takes only between two and five minutes to complete.</span></li>
+        <li><strong data-text="common2H">They are based on real tests.</strong> <span data-text="common2">Each one is based on a check that doctors use around the world.</span></li>
+        <li><strong data-text="common3H">They do not depend on reading.</strong> <span data-text="common3">The tests use drawings, pictures, numbers and colours, so they work equally well in every language.</span></li>
+        <li><strong data-text="common4H">They look at how you answer, not only what you answer.</strong> <span data-text="common4">The website records details such as timing and pauses, which can reveal more than the final result alone.</span></li>
+        <li><strong data-text="common5H">They are a guide, not a diagnosis.</strong> <span data-text="common5">Only a doctor can diagnose dementia, so these tests are designed to help you decide whether to seek a check-up.</span></li>
       </ul>
 
-      <h2>How the three tests work together</h2>
-      <p>Dementia can affect several different thinking skills, and it does not always affect them all in the same way. Because each test focuses on a different skill, taking all three gives a fuller picture than any single test could give on its own.</p>
+      <h2 data-text="togetherH">How the three tests work together</h2>
+      <p data-text="togetherP">Dementia can affect several different thinking skills, and it does not always affect them all in the same way. Because each test focuses on a different skill, taking all three gives a fuller picture than any single test could give on its own.</p>
 
       <table class="skills">
         <thead>
-          <tr><th>Test</th><th>The main skill it checks</th><th>Time needed</th></tr>
+          <tr><th data-text="thTest">Test</th><th data-text="thSkill">The main skill it checks</th><th data-text="thTime">Time needed</th></tr>
         </thead>
         <tbody>
-          <tr><td>The clock-drawing test</td><td>Planning, and judging shapes and space</td><td>About 2 minutes</td></tr>
-          <tr><td>The picture memory test</td><td>Learning and remembering new information</td><td>About 5 minutes, including a short wait</td></tr>
-          <tr><td>The join-the-dots test</td><td>Speed, attention and switching between tasks</td><td>About 3 minutes</td></tr>
+          <tr><td data-text="clockTest">The clock-drawing test</td><td data-text="clockSkill">Planning, and judging shapes and space</td><td data-text="clockTime">About 2 minutes</td></tr>
+          <tr><td data-text="memoryTest">The picture memory test</td><td data-text="memorySkill">Learning and remembering new information</td><td data-text="memoryTime">About 5 minutes, including a short wait</td></tr>
+          <tr><td data-text="dotsTest">The join-the-dots test</td><td data-text="dotsSkill">Speed, attention and switching between tasks</td><td data-text="dotsTime">About 3 minutes</td></tr>
         </tbody>
       </table>
     </div>
 
-    <button class="big-btn wide" data-go="tests">Choose a test to take</button>
+    <button class="big-btn wide" data-go="tests" data-text="chooseToTake">Choose a test to take</button>
   </section>
 
   <!-- Page 3: The clock-drawing test -->
@@ -207,32 +210,32 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></svg>
         <span data-text="home">Home</span>
       </button>
-      <button class="link-btn" data-go="about">Back to all tests</button>
+      <button class="link-btn" data-go="about" data-text="backToAll">Back to all tests</button>
     </div>
 
-    <h1 class="title">The clock-drawing test</h1>
+    <h1 class="title" data-text="clockTest">The clock-drawing test</h1>
 
     <div class="reading">
-      <h2>What is it?</h2>
-      <p>The clock-drawing test is one of the most widely used checks of memory and thinking in the world. Doctors have relied on it for decades because it is quick and simple to do, yet it draws on many different parts of the brain at the same time.</p>
+      <h2 data-text="whatIsIt">What is it?</h2>
+      <p data-text="clockWhat">The clock-drawing test is one of the most widely used checks of memory and thinking in the world. Doctors have relied on it for decades because it is quick and simple to do, yet it draws on many different parts of the brain at the same time.</p>
 
-      <h2>What will I do?</h2>
+      <h2 data-text="whatWillIDo">What will I do?</h2>
       <ol class="steps">
-        <li>First, you will read or listen to a short instruction.</li>
-        <li>Next, you will draw a clock face with all twelve numbers, using your finger or a stylus.</li>
-        <li>Finally, you will draw the hands so that the clock shows ten past eleven.</li>
+        <li data-text="clockStep1">First, you will read or listen to a short instruction.</li>
+        <li data-text="clockStep2">Next, you will draw a clock face with all twelve numbers, using your finger or a stylus.</li>
+        <li data-text="clockStep3">Finally, you will draw the hands so that the clock shows ten past eleven.</li>
       </ol>
 
-      <h2>What does it check?</h2>
-      <p>To draw a clock correctly, you need to remember what a clock looks like, plan where each number should go, and work out where the hands should point. As well as looking at your finished drawing, our website also notices how you drew it, including any pauses, because this can reveal more than the final picture alone.</p>
+      <h2 data-text="whatCheck">What does it check?</h2>
+      <p data-text="clockCheck">To draw a clock correctly, you need to remember what a clock looks like, plan where each number should go, and work out where the hands should point. As well as looking at your finished drawing, our website also notices how you drew it, including any pauses, because this can reveal more than the final picture alone.</p>
 
       <div class="good-to-know">
-        <h2>Good to know</h2>
-        <p>The test takes about two minutes. It is easiest to do on a tablet, and you should wear your glasses if you normally use them. Please remember that this test is a guide and not a diagnosis.</p>
+        <h2 data-text="goodToKnow">Good to know</h2>
+        <p data-text="clockGood">The test takes about two minutes. It is easiest to do on a tablet, and you should wear your glasses if you normally use them. Please remember that this test is a guide and not a diagnosis.</p>
       </div>
     </div>
 
-    <button class="big-btn wide take-test" data-test="clock">Take this test</button>
+    <button class="big-btn wide take-test" data-test="clock" data-text="takeThisTest">Take this test</button>
     <p class="notice" hidden data-text="comingSoon"></p>
   </section>
 
@@ -243,32 +246,32 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></svg>
         <span data-text="home">Home</span>
       </button>
-      <button class="link-btn" data-go="about">Back to all tests</button>
+      <button class="link-btn" data-go="about" data-text="backToAll">Back to all tests</button>
     </div>
 
-    <h1 class="title">The picture memory test</h1>
+    <h1 class="title" data-text="memoryTest">The picture memory test</h1>
 
     <div class="reading">
-      <h2>What is it?</h2>
-      <p>The picture memory test checks how well you can learn something new and remember it a few minutes later. It is based on the memory section of the Mini-Cog, a check used by doctors in many countries. Instead of words, it uses pictures, so it works in any language.</p>
+      <h2 data-text="whatIsIt">What is it?</h2>
+      <p data-text="memoryWhat">The picture memory test checks how well you can learn something new and remember it a few minutes later. It is based on the memory section of the Mini-Cog, a check used by doctors in many countries. Instead of words, it uses pictures, so it works in any language.</p>
 
-      <h2>What will I do?</h2>
+      <h2 data-text="whatWillIDo">What will I do?</h2>
       <ol class="steps">
-        <li>First, you will look at five everyday pictures and tap on each one.</li>
-        <li>Next, you will spend a few minutes on a different short task.</li>
-        <li>Finally, you will find the pictures you saw earlier among a larger group of pictures.</li>
+        <li data-text="memoryStep1">First, you will look at five everyday pictures and tap on each one.</li>
+        <li data-text="memoryStep2">Next, you will spend a few minutes on a different short task.</li>
+        <li data-text="memoryStep3">Finally, you will find the pictures you saw earlier among a larger group of pictures.</li>
       </ol>
 
-      <h2>What does it check?</h2>
-      <p>The ability to remember recent events is often the first kind of memory to change when someone begins to have memory problems. This test checks that ability in a simple and gentle way.</p>
+      <h2 data-text="whatCheck">What does it check?</h2>
+      <p data-text="memoryCheck">The ability to remember recent events is often the first kind of memory to change when someone begins to have memory problems. This test checks that ability in a simple and gentle way.</p>
 
       <div class="good-to-know">
-        <h2>Good to know</h2>
-        <p>The test takes about five minutes, including the short wait. It works best in a quiet place where you will not be interrupted. Please remember that this test is a guide and not a diagnosis.</p>
+        <h2 data-text="goodToKnow">Good to know</h2>
+        <p data-text="memoryGood">The test takes about five minutes, including the short wait. It works best in a quiet place where you will not be interrupted. Please remember that this test is a guide and not a diagnosis.</p>
       </div>
     </div>
 
-    <button class="big-btn wide take-test" data-test="memory">Take this test</button>
+    <button class="big-btn wide take-test" data-test="memory" data-text="takeThisTest">Take this test</button>
     <p class="notice" hidden data-text="comingSoon"></p>
   </section>
 
@@ -279,36 +282,37 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></svg>
         <span data-text="home">Home</span>
       </button>
-      <button class="link-btn" data-go="about">Back to all tests</button>
+      <button class="link-btn" data-go="about" data-text="backToAll">Back to all tests</button>
     </div>
 
-    <h1 class="title">The join-the-dots test</h1>
+    <h1 class="title" data-text="dotsTest">The join-the-dots test</h1>
 
     <div class="reading">
-      <h2>What is it?</h2>
-      <p>The join-the-dots test is based on the Trail Making Test, which doctors have used since the 1940s. It looks at how quickly you can find things on a screen and how easily you can switch between two different rules.</p>
+      <h2 data-text="whatIsIt">What is it?</h2>
+      <p data-text="dotsWhat">The join-the-dots test is based on the Trail Making Test, which doctors have used since the 1940s. It looks at how quickly you can find things on a screen and how easily you can switch between two different rules.</p>
 
-      <h2>What will I do?</h2>
+      <h2 data-text="whatWillIDo">What will I do?</h2>
       <ol class="steps">
-        <li>First, you will practise on a few dots so that you know what to do.</li>
-        <li>Next, you will tap numbered circles in order, starting with 1, then 2, then 3, as quickly as you can.</li>
-        <li>Finally, you will do the same again, but this time switching between two colours as you go.</li>
+        <li data-text="dotsStep1">First, you will practise on a few dots so that you know what to do.</li>
+        <li data-text="dotsStep2">Next, you will tap numbered circles in order, starting with 1, then 2, then 3, as quickly as you can.</li>
+        <li data-text="dotsStep3">Finally, you will do the same again, but this time switching between two colours as you go.</li>
       </ol>
 
-      <h2>What does it check?</h2>
-      <p>This test checks your speed, your attention and your ability to switch between two tasks. These organising skills are the ones we rely on for everyday activities such as cooking a meal, managing money and following directions.</p>
+      <h2 data-text="whatCheck">What does it check?</h2>
+      <p data-text="dotsCheck">This test checks your speed, your attention and your ability to switch between two tasks. These organising skills are the ones we rely on for everyday activities such as cooking a meal, managing money and following directions.</p>
 
       <div class="good-to-know">
-        <h2>Good to know</h2>
-        <p>The test takes about three minutes and works best on a tablet. If you make a mistake, that is completely fine; simply carry on. Please remember that this test is a guide and not a diagnosis.</p>
+        <h2 data-text="goodToKnow">Good to know</h2>
+        <p data-text="dotsGood">The test takes about three minutes and works best on a tablet. If you make a mistake, that is completely fine; simply carry on. Please remember that this test is a guide and not a diagnosis.</p>
       </div>
     </div>
 
-    <button class="big-btn wide take-test" data-test="dots">Take this test</button>
+    <button class="big-btn wide take-test" data-test="dots" data-text="takeThisTest">Take this test</button>
     <p class="notice" hidden data-text="comingSoon"></p>
   </section>
 
   <script src="js/translations.js"></script>
+  <script src="js/learn-more-text.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>
