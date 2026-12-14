@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Memory Check</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Noto+Sans+Arabic:wght@400;700&family=Noto+Sans+Devanagari:wght@400;700&family=Noto+Sans+Malayalam:wght@400;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Screen 1: choose a language -->
+  <section id="screen-language" class="screen">
+    <h1 class="title">Choose your language</h1>
+    <div class="language-grid">
+      <button class="language-btn" data-lang="en">
+        <span class="greeting">Hello</span>
+        <span class="lang-name">English</span>
+      </button>
+      <button class="language-btn" data-lang="ar">
+        <span class="greeting" lang="ar">مرحباً</span>
+        <span class="lang-name" lang="ar">العربية</span>
+      </button>
+      <button class="language-btn" data-lang="hi">
+        <span class="greeting" lang="hi">नमस्ते</span>
+        <span class="lang-name" lang="hi">हिन्दी</span>
+      </button>
+      <button class="language-btn" data-lang="ur">
+        <span class="greeting" lang="ur">آداب</span>
+        <span class="lang-name" lang="ur">اردو</span>
+      </button>
+      <button class="language-btn" data-lang="ml">
+        <span class="greeting" lang="ml">നമസ്കാരം</span>
+        <span class="lang-name" lang="ml">മലയാളം</span>
+      </button>
+      <button class="language-btn" data-lang="tl">
+        <span class="greeting">Kumusta</span>
+        <span class="lang-name">Tagalog</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Screen 2: quick login or guest -->
+  <section id="screen-login" class="screen" hidden>
+    <div class="top-bar">
+      <button class="home-btn" data-go="home">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></svg>
+        <span data-text="home">Home</span>
+      </button>
+      <button class="link-btn" data-go="language" data-text="changeLanguage">Change language</button>
+    </div>
+
+    <h1 class="title" data-text="loginHeading">How would you like to continue?</h1>
+
+    <div class="choice-row">
+      <div class="choice-card">
+        <h2 data-text="quickLogin">Quick login</h2>
+        <p data-text="quickLoginNote">Use your email and phone number. No password needed.</p>
+        <form id="login-form" novalidate>
+          <label for="email" data-text="email">Email address</label>
+          <input id="email" type="email" autocomplete="email" dir="ltr">
+          <label for="phone" data-text="phone">Phone number</label>
+          <input id="phone" type="tel" autocomplete="tel" dir="ltr">
+          <p id="form-error" class="error" hidden data-text="formError"></p>
+          <button type="submit" class="big-btn" data-text="continue">Continue</button>
+        </form>
+      </div>
+
+      <div class="choice-card">
+        <h2 data-text="guest">Continue as guest</h2>
+        <p data-text="guestNote">Take a test without saving your results.</p>
+        <button id="guest-btn" class="big-btn secondary" data-text="guest">Continue as guest</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screen 3: home page, choose a test -->
+  <section id="screen-tests" class="screen" hidden>
+    <div class="top-bar">
+      <button class="home-btn" data-go="home">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></svg>
+        <span data-text="home">Home</span>
+      </button>
+      <button class="link-btn" data-go="language" data-text="changeLanguage">Change language</button>
+    </div>
+
+    <h1 class="title" data-text="chooseTest">Which test would you like to try?</h1>
+
+    <div class="test-grid">
+      <button class="test-box" data-test="clock">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <circle cx="60" cy="60" r="48" class="line"/>
+          <g class="tick">
+            <line x1="60" y1="18" x2="60" y2="26"/>
+            <line x1="102" y1="60" x2="94" y2="60"/>
+            <line x1="60" y1="102" x2="60" y2="94"/>
+            <line x1="18" y1="60" x2="26" y2="60"/>
+          </g>
+          <!-- hands set to ten past eleven -->
+          <line x1="60" y1="60" x2="47" y2="38" class="hand"/>
+          <line x1="60" y1="60" x2="90" y2="43" class="hand"/>
+          <circle cx="60" cy="60" r="4" class="dot"/>
+        </svg>
+        <span data-text="clockTest">The clock-drawing test</span>
+      </button>
+
+      <button class="test-box" data-test="memory">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <!-- key -->
+          <circle cx="22" cy="40" r="10" class="line"/>
+          <path d="M32 40h22m-6 0v8m-7-8v6" class="line"/>
+          <!-- apple -->
+          <path d="M90 30c-8-6-18 0-16 12 2 10 8 16 16 13 8 3 14-3 16-13 2-12-8-18-16-12z" class="line"/>
+          <path d="M90 30c0-5 2-8 6-10" class="line"/>
+          <!-- cup -->
+          <path d="M42 72h30v14a12 12 0 0 1-12 12h-6a12 12 0 0 1-12-12z" class="line"/>
+          <path d="M72 76h5a6 6 0 0 1 0 12h-5" class="line"/>
+        </svg>
+        <span data-text="memoryTest">The picture memory test</span>
+      </button>
+
+      <button class="test-box" data-test="dots">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <polyline points="24,90 46,36 72,74 96,28" class="line"/>
+          <g class="num-dot">
+            <circle cx="24" cy="90" r="11"/><text x="24" y="95">1</text>
+            <circle cx="46" cy="36" r="11"/><text x="46" y="41">2</text>
+            <circle cx="72" cy="74" r="11"/><text x="72" y="79">3</text>
+            <circle cx="96" cy="28" r="11"/><text x="96" y="33">4</text>
+          </g>
+        </svg>
+        <span data-text="dotsTest">The join-the-dots test</span>
+      </button>
+    </div>
+
+    <p id="not-ready" class="notice" hidden data-text="comingSoon"></p>
+
+    <button id="learn-more-btn" class="big-btn secondary wide" data-text="learnMore">Learn more about the tests</button>
+  </section>
+
+  <script src="js/translations.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
