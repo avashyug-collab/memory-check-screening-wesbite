@@ -47,6 +47,34 @@ function goHome() {
   }
 }
 
+// Changes the words on an element and its data-text key,
+// so it stays right if the language is changed later.
+function setText(el, key) {
+  el.dataset.text = key;
+  el.textContent = TRANSLATIONS[state.language || "en"][key];
+}
+
+// Sends a finished test to Flask (the /api/results route in app.py)
+// and shows whether it worked in "message".
+function saveResult(testName, details, message, savedKey, errorKey) {
+  fetch("/api/results", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      user_id: state.userId,
+      test: testName,
+      score: null, // TODO: scoring comes later
+      details: JSON.stringify(details)
+    })
+  })
+    .then(function (response) {
+      setText(message, response.ok ? savedKey : errorKey);
+    })
+    .catch(function () {
+      setText(message, errorKey);
+    });
+}
+
 // Shows the "not ready yet" message on the current screen.
 function showNotReady(fromElement) {
   const notice = fromElement.closest(".screen").querySelector(".notice");
@@ -105,11 +133,13 @@ document.getElementById("guest-btn").addEventListener("click", function () {
 
 // ---------- Test-choice screen ----------
 
-// Starts the test with this name. Only the clock test is built so far.
-// startClockTest is in clock-test.js.
+// Starts the test with this name.
+// startClockTest is in clock-test.js and startDotsTest is in dots-test.js.
 function startTest(name, button) {
   if (name === "clock") {
     startClockTest();
+  } else if (name === "dots") {
+    startDotsTest();
   } else {
     showNotReady(button);
   }

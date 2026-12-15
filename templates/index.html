@@ -373,10 +373,78 @@
     <p class="info-note" data-text="resultsSoon">A page explaining your result is coming soon.</p>
   </section>
 
+
+  <!-- ============================================================
+       JOIN-THE-DOTS TEST
+       Screens: instructions, a message before each part, the dots, finished.
+       The code is in static/js/dots-test.js
+       ============================================================ -->
+
+  <!-- Dots test: instructions -->
+  <section id="screen-dots-intro" class="screen" hidden>
+    <div class="top-bar">
+      <button class="home-btn" data-go="home">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></svg>
+        <span data-text="home">Home</span>
+      </button>
+    </div>
+
+    <h1 class="title" data-text="dotsTest">The join-the-dots test</h1>
+
+    <div class="reading">
+      <p data-text="dotsIntro">In this test you will tap circles in order, as quickly and carefully as you can.</p>
+      <ol class="steps">
+        <li data-text="dotsStep1">First, you will practise on a few dots so that you know what to do.</li>
+        <li data-text="dotsStep2">Next, you will tap numbered circles in order, starting with 1, then 2, then 3, as quickly as you can.</li>
+        <li data-text="dotsStep3">Finally, you will do the same again, but this time switching between two colours as you go.</li>
+      </ol>
+      <p data-text="dotsIntroTip">If you tap the wrong circle, it will flash red. That is fine: find the right one and carry on.</p>
+    </div>
+
+    <div class="button-row">
+      <button id="dots-listen" class="big-btn secondary" data-text="listen">Listen to the instructions</button>
+      <button id="dots-start" class="big-btn" data-text="start">Start</button>
+    </div>
+  </section>
+
+  <!-- Dots test: the message before each part -->
+  <section id="screen-dots-stage" class="screen" hidden>
+    <h1 id="dots-stage-title" class="title" data-text="practice">Practice</h1>
+    <div class="reading">
+      <p id="dots-stage-text" class="lead" data-text="dotsPracticeAText"></p>
+    </div>
+    <button id="dots-ready" class="big-btn wide" data-text="ready">I am ready</button>
+  </section>
+
+  <!-- Dots test: the circles -->
+  <section id="screen-dots-play" class="screen" hidden>
+    <h1 id="dots-play-instruction" class="title draw-title" data-text="dotsPlayA">Tap the circles in order, starting with 1.</h1>
+    <svg id="dots-board" class="draw-area dots-board" viewBox="0 0 100 100"></svg>
+  </section>
+
+  <!-- Dots test: finished -->
+  <section id="screen-dots-done" class="screen" hidden>
+    <h1 class="title" data-text="doneTitle">Thank you</h1>
+    <p id="dots-save-message" class="lead"></p>
+
+    <table class="skills dots-summary">
+      <tbody>
+        <tr><td data-text="part1Time">Part 1 time</td><td id="dots-time-a"></td></tr>
+        <tr><td data-text="part2Time">Part 2 time</td><td id="dots-time-b"></td></tr>
+        <tr><td data-text="mistakes">Mistakes</td><td id="dots-errors"></td></tr>
+      </tbody>
+    </table>
+
+    <button class="big-btn wide" data-go="tests" data-text="backToTests">Back to the tests</button>
+    <p class="info-note" data-text="resultsSoon">A page explaining your result is coming soon.</p>
+  </section>
+
   <script src="{{ url_for('static', filename='js/translations.js') }}"></script>
   <script src="{{ url_for('static', filename='js/learn-more-text.js') }}"></script>
   <script src="{{ url_for('static', filename='js/clock-text.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/dots-text.js') }}"></script>
   <script src="{{ url_for('static', filename='js/app.js') }}"></script>
   <script src="{{ url_for('static', filename='js/clock-test.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/dots-test.js') }}"></script>
 </body>
 </html>

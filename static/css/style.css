@@ -398,3 +398,31 @@ table.skills tr:last-child td { border-bottom: none; }
   .button-row { flex-wrap: wrap; }
   .button-row .big-btn { flex: 1 1 100%; }
 }
+
+/* ---------- Join-the-dots ---------- */
+
+.dots-board { cursor: default; }
+
+.dot-circle { cursor: pointer; }
+
+.dot-circle circle { stroke: #fff; stroke-width: 0.6; transition: fill 0.15s; }
+
+.dot-circle text {
+  fill: #fff;
+  font-size: 4.4px;
+  font-weight: 700;
+  text-anchor: middle;
+  dominant-baseline: central;
+  pointer-events: none; /* taps go to the circle, not the number */
+}
+
+/* Tapped correctly: faded, with a dark ring. */
+.dot-circle.done circle { opacity: 0.45; stroke: var(--text); }
+
+/* Tapped wrongly: red for a moment. */
+.dot-circle.wrong circle { fill: var(--error) !important; }
+
+#dots-lines line { stroke: var(--text); stroke-width: 0.7; stroke-linecap: round; opacity: 0.6; }
+
+.dots-summary { max-width: 420px; margin: 0 auto; }
+.dots-summary td:last-child { font-weight: 700; text-align: end; }

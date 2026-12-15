@@ -31,13 +31,6 @@ const LINE_WIDTH = 4;
 
 // ---------- Small helpers ----------
 
-// Changes the words on an element and its data-text key,
-// so it stays right if the language is changed later.
-function setText(el, key) {
-  el.dataset.text = key;
-  el.textContent = TRANSLATIONS[state.language || "en"][key];
-}
-
 // Time since the drawing started, in milliseconds.
 function now() {
   return Math.round(performance.now() - clock.startTime);
@@ -243,29 +236,15 @@ function finishClockTest() {
   replayDrawing();
 }
 
-// Sends the drawing to Flask (the /api/results route in app.py).
+// Sends the drawing to Flask. saveResult is in app.js.
 function saveClockResult(message) {
-  fetch("/api/results", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      user_id: state.userId,
-      test: "clock",
-      score: null, // TODO: scoring comes later
-      details: JSON.stringify({
-        summary: clock.summary,
-        strokes: clock.strokes,
-        screenSize: Math.round(canvas.getBoundingClientRect().width),
-        language: state.language
-      })
-    })
-  })
-    .then(function (response) {
-      setText(message, response.ok ? "doneSaved" : "doneError");
-    })
-    .catch(function () {
-      setText(message, "doneError");
-    });
+  const details = {
+    summary: clock.summary,
+    strokes: clock.strokes,
+    screenSize: Math.round(canvas.getBoundingClientRect().width),
+    language: state.language
+  };
+  saveResult("clock", details, message, "doneSaved", "doneError");
 }
 
 // ---------- Replay ----------
