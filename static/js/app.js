@@ -134,12 +134,14 @@ document.getElementById("guest-btn").addEventListener("click", function () {
 // ---------- Test-choice screen ----------
 
 // Starts the test with this name.
-// startClockTest is in clock-test.js and startDotsTest is in dots-test.js.
+// Each start function is in that test's own file, such as clock-test.js.
 function startTest(name, button) {
   if (name === "clock") {
     startClockTest();
   } else if (name === "dots") {
     startDotsTest();
+  } else if (name === "memory") {
+    startMemoryTest();
   } else {
     showNotReady(button);
   }

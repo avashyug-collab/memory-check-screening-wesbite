@@ -439,12 +439,96 @@
     <p class="info-note" data-text="resultsSoon">A page explaining your result is coming soon.</p>
   </section>
 
+
+  <!-- ============================================================
+       PICTURE MEMORY TEST
+       Screens: instructions, learn the pictures, a message screen,
+       the "odd one out" task (to fill the wait), choose the pictures, finished.
+       The code is in static/js/memory-test.js and the pictures in pictures.js
+       ============================================================ -->
+
+  <!-- Memory test: instructions -->
+  <section id="screen-memory-intro" class="screen" hidden>
+    <div class="top-bar">
+      <button class="home-btn" data-go="home">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></svg>
+        <span data-text="home">Home</span>
+      </button>
+    </div>
+
+    <h1 class="title" data-text="memoryTest">The picture memory test</h1>
+
+    <div class="reading">
+      <p data-text="memoryIntro">In this test you will look at some pictures and try to remember them.</p>
+      <ol class="steps">
+        <li data-text="memoryStep1">First, you will look at five everyday pictures and tap on each one.</li>
+        <li data-text="memoryStep2">Next, you will spend a few minutes on a different short task.</li>
+        <li data-text="memoryStep3">Finally, you will find the pictures you saw earlier among a larger group of pictures.</li>
+      </ol>
+      <p data-text="memoryIntroTip">There are no trick questions. Just do your best.</p>
+    </div>
+
+    <div class="button-row">
+      <button id="memory-listen" class="big-btn secondary" data-text="listen">Listen to the instructions</button>
+      <button id="memory-start" class="big-btn" data-text="start">Start</button>
+    </div>
+  </section>
+
+  <!-- Memory test: learn the five pictures -->
+  <section id="screen-memory-learn" class="screen" hidden>
+    <h1 class="title draw-title" data-text="learnTitle">Remember these five pictures</h1>
+    <p class="lead" data-text="learnText">Tap each picture as you look at it. Try to remember them, because we will ask you about them later.</p>
+    <div id="memory-learn-grid" class="picture-grid five"></div>
+    <button id="memory-learned" class="big-btn wide" data-text="lookedAll" disabled>I have looked at them all</button>
+  </section>
+
+  <!-- Memory test: message between parts -->
+  <section id="screen-memory-message" class="screen" hidden>
+    <h1 id="memory-message-title" class="title" data-text="oddTitle">A different short task</h1>
+    <div class="reading">
+      <p id="memory-message-text" class="lead" data-text="oddText"></p>
+    </div>
+    <button id="memory-message-ready" class="big-btn wide" data-text="ready">I am ready</button>
+  </section>
+
+  <!-- Memory test: odd one out -->
+  <section id="screen-memory-odd" class="screen" hidden>
+    <h1 class="title draw-title" data-text="oddPlay">Tap the shape that is different.</h1>
+    <div id="memory-odd-grid" class="odd-grid"></div>
+  </section>
+
+  <!-- Memory test: choose the pictures -->
+  <section id="screen-memory-recall" class="screen" hidden>
+    <h1 class="title draw-title" data-text="recallPlay">Tap the pictures you saw earlier.</h1>
+    <div id="memory-recall-grid" class="picture-grid sixteen"></div>
+    <button id="memory-recall-done" class="big-btn wide" data-text="finished" disabled>I have finished</button>
+  </section>
+
+  <!-- Memory test: finished -->
+  <section id="screen-memory-done" class="screen" hidden>
+    <h1 class="title" data-text="doneTitle">Thank you</h1>
+    <p id="memory-save-message" class="lead"></p>
+
+    <table class="skills dots-summary">
+      <tbody>
+        <tr><td data-text="rememberedLabel">Pictures remembered</td><td id="memory-score"></td></tr>
+        <tr><td data-text="wrongPicks">Other pictures chosen</td><td id="memory-wrong"></td></tr>
+      </tbody>
+    </table>
+
+    <button class="big-btn wide" data-go="tests" data-text="backToTests">Back to the tests</button>
+    <p class="info-note" data-text="resultsSoon">A page explaining your result is coming soon.</p>
+  </section>
+
   <script src="{{ url_for('static', filename='js/translations.js') }}"></script>
   <script src="{{ url_for('static', filename='js/learn-more-text.js') }}"></script>
   <script src="{{ url_for('static', filename='js/clock-text.js') }}"></script>
   <script src="{{ url_for('static', filename='js/dots-text.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/memory-text.js') }}"></script>
   <script src="{{ url_for('static', filename='js/app.js') }}"></script>
   <script src="{{ url_for('static', filename='js/clock-test.js') }}"></script>
   <script src="{{ url_for('static', filename='js/dots-test.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/pictures.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/memory-test.js') }}"></script>
 </body>
 </html>
