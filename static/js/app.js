@@ -105,10 +105,19 @@ document.getElementById("guest-btn").addEventListener("click", function () {
 
 // ---------- Test-choice screen ----------
 
-// The tests themselves are not built yet.
+// Starts the test with this name. Only the clock test is built so far.
+// startClockTest is in clock-test.js.
+function startTest(name, button) {
+  if (name === "clock") {
+    startClockTest();
+  } else {
+    showNotReady(button);
+  }
+}
+
 document.querySelectorAll("#screen-tests .test-box").forEach(function (box) {
   box.addEventListener("click", function () {
-    showNotReady(box);
+    startTest(box.dataset.test, box);
   });
 });
 
@@ -131,8 +140,7 @@ aboutGrid.querySelectorAll(".test-box").forEach(function (box) {
 
 document.querySelectorAll(".take-test").forEach(function (btn) {
   btn.addEventListener("click", function () {
-    // TODO: start the test named in btn.dataset.test
-    showNotReady(btn);
+    startTest(btn.dataset.test, btn);
   });
 });
 

@@ -229,7 +229,8 @@ input:focus { border-color: var(--accent); outline: none; }
 .num-dot circle { fill: var(--card); stroke: var(--accent); stroke-width: 3; }
 .num-dot text { font-size: 14px; font-weight: 700; text-anchor: middle; fill: var(--text); }
 
-.notice {
+.notice,
+.info-note {
   text-align: center;
   background: #fff4d6;
   border-radius: 10px;
@@ -353,4 +354,47 @@ table.skills tr:last-child td { border-bottom: none; }
   .test-box svg { max-width: 140px; }
   .compare { grid-template-columns: 1fr; }
   table.skills th, table.skills td { padding: 10px; font-size: 0.9rem; }
+}
+
+/* ---------- Tests ---------- */
+
+.button-row {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 28px;
+}
+
+.button-row .big-btn { width: auto; min-width: 200px; }
+
+.big-btn:disabled,
+.big-btn:disabled:hover {
+  background: var(--accent);
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.draw-title { margin-bottom: 20px; }
+
+/* The square the person draws in. */
+.draw-area {
+  display: block;
+  width: min(92vw, 62vh, 600px);
+  aspect-ratio: 1;
+  margin: 0 auto;
+  background: #fff;
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  touch-action: none; /* stops the page scrolling while drawing with a finger */
+  cursor: crosshair;
+}
+
+.draw-area.small {
+  width: min(80vw, 40vh, 360px);
+  cursor: default;
+}
+
+@media (max-width: 800px) {
+  .button-row { flex-wrap: wrap; }
+  .button-row .big-btn { flex: 1 1 100%; }
 }

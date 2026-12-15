@@ -6,8 +6,9 @@ What works so far:
 
 1. **Choose your language.** Each language is shown in its own script with a greeting.
 2. **Log in or continue as a guest.** Quick login asks only for an email and phone number, and saves the person in the database.
-3. **Choose a test.** The clock-drawing test, the picture memory test and the join-the-dots test (the tests are not built yet).
-4. **Learn more about the tests.** An overview page and one page per test, in all six languages.
+3. **Choose a test.** The clock-drawing test, the picture memory test and the join-the-dots test.
+4. **The clock-drawing test works.** The person draws the clock face, then the hands. Every stroke is recorded with its timing, the drawing is replayed at the end, and for logged-in users it is saved through `/api/results`.
+5. **Learn more about the tests.** An overview page and one page per test, in all six languages.
 
 ## How to run it
 
@@ -33,6 +34,7 @@ The first run creates `memory_check.db`, a SQLite database. It is in `.gitignore
 | The page itself | HTML | `templates/index.html` |
 | Colours and layout | CSS | `static/css/style.css` |
 | Anything that happens on the page | JavaScript | `static/js/` |
+| The clock test | JavaScript | `static/js/clock-test.js` (words in `clock-text.js`) |
 
 The browser and Flask talk with JSON. For example, the login form in `static/js/app.js` sends the email and phone to `/api/login` in `app.py`, which saves them and replies with the user's id.
 
@@ -40,12 +42,13 @@ The browser and Flask talk with JSON. For example, the login form in `static/js/
 | --- | --- |
 | `/` | Sends the website |
 | `/api/login` (POST) | Saves a new user, or finds an existing one |
-| `/api/results` (POST) | Saves a test result. Ready for when the tests are built. |
+| `/api/results` (POST) | Saves a test result. The clock test uses it. |
 
 ## Still to do
 
 - Send a code by text message before logging in, and remember the login with a Flask session.
-- The three tests.
+- Score the clock drawing and build the results page.
+- The picture memory and join-the-dots tests.
 - A dashboard of past results for logged-in users.
 - Email results to guests who ask for them.
 - Have a native speaker check each translation.
