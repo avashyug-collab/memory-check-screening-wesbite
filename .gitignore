@@ -1,0 +1,6 @@
+# The database holds people's details, so it must never go on GitHub.
+*.db
+__pycache__/
+venv/
+.venv/
+.vscode/

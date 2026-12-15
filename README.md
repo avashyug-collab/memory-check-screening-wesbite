@@ -2,32 +2,52 @@
 
 A simple website where people, especially those over 50, can take short memory and thinking checks in their own language.
 
-This is the first part of the site:
+What works so far:
 
-1. **Choose your language.** Each language is shown in its own script with a greeting, so people can find theirs easily.
-2. **Log in or continue as a guest.** Quick login asks only for an email and phone number.
-3. **Choose a test.** Three large boxes: the clock-drawing test, the picture memory test and the join-the-dots test.
-
-The tests and the "learn more" pages are not built yet.
+1. **Choose your language.** Each language is shown in its own script with a greeting.
+2. **Log in or continue as a guest.** Quick login asks only for an email and phone number, and saves the person in the database.
+3. **Choose a test.** The clock-drawing test, the picture memory test and the join-the-dots test (the tests are not built yet).
+4. **Learn more about the tests.** An overview page and one page per test, in all six languages.
 
 ## How to run it
 
-No setup is needed. Open `index.html` in a web browser.
+You need Python 3. In a terminal, inside this folder:
 
-## Files
+```
+python -m venv venv
+venv\Scripts\activate          (Windows)
+source venv/bin/activate       (Mac)
+pip install -r requirements.txt
+python app.py
+```
 
-| File | What it does |
+Then open http://127.0.0.1:5000 in Chrome. Opening `index.html` directly no longer works, because Flask now sends the page.
+
+The first run creates `memory_check.db`, a SQLite database. It is in `.gitignore` because it holds people's details.
+
+## How it fits together
+
+| Part | Language | Where |
+| --- | --- | --- |
+| Backend: pages, login, saving results | Python (Flask) | `app.py` |
+| The page itself | HTML | `templates/index.html` |
+| Colours and layout | CSS | `static/css/style.css` |
+| Anything that happens on the page | JavaScript | `static/js/` |
+
+The browser and Flask talk with JSON. For example, the login form in `static/js/app.js` sends the email and phone to `/api/login` in `app.py`, which saves them and replies with the user's id.
+
+| Route | What it does |
 | --- | --- |
-| `index.html` | The three screens |
-| `css/style.css` | Colours, sizes and layout. The colours are at the top. |
-| `js/translations.js` | Every word on the site, in each language |
-| `js/app.js` | Moving between screens and switching language |
+| `/` | Sends the website |
+| `/api/login` (POST) | Saves a new user, or finds an existing one |
+| `/api/results` (POST) | Saves a test result. Ready for when the tests are built. |
 
 ## Still to do
 
-- Real login: send a code by text message and save results for logged-in users.
+- Send a code by text message before logging in, and remember the login with a Flask session.
 - The three tests.
-- The "learn more" pages.
+- A dashboard of past results for logged-in users.
+- Email results to guests who ask for them.
 - Have a native speaker check each translation.
 
 Languages: English, Arabic, Hindi, Urdu, Malayalam and Tagalog.

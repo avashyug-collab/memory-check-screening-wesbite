@@ -6,7 +6,9 @@ const RTL_LANGUAGES = ["ar", "ur"];
 const state = {
   language: null,
   // "guest" or "loggedIn" once they have chosen; null before that
-  mode: null
+  mode: null,
+  // the id the server gave us after login; null for guests
+  userId: null
 };
 
 function showScreen(name) {
@@ -78,10 +80,22 @@ loginForm.addEventListener("submit", function (event) {
   }
   formError.hidden = true;
 
-  // TODO: send a code by text message and check it.
-  // For now we only remember that they logged in, on this page only.
-  state.mode = "loggedIn";
-  showScreen("tests");
+  // Send the details to the Flask server (the /api/login route in app.py).
+  fetch("/api/login", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ email: email, phone: phone, language: state.language })
+  })
+    .then(function (response) { return response.json(); })
+    .then(function (answer) {
+      if (!answer.ok) {
+        formError.hidden = false;
+        return;
+      }
+      state.mode = "loggedIn";
+      state.userId = answer.user_id;
+      showScreen("tests");
+    });
 });
 
 document.getElementById("guest-btn").addEventListener("click", function () {
