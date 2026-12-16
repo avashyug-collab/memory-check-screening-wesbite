@@ -239,25 +239,42 @@ function finishStage() {
   }
 }
 
+// "I would like to stop" ends the test early. Whatever is not finished counts as not completed.
+document.getElementById("dots-stop").addEventListener("click", function () {
+  finishDotsTest();
+});
+
 function finishDotsTest() {
   const a = dots.results.partA;
   const b = dots.results.partB;
   const words = TRANSLATIONS[state.language || "en"];
 
   const summary = {
-    partATimeMs: a.timeMs,
-    partBTimeMs: b.timeMs,
-    partAErrors: a.errors,
-    partBErrors: b.errors,
+    completed: Boolean(a && b),
+    partATimeMs: a ? a.timeMs : null,
+    partBTimeMs: b ? b.timeMs : null,
+    partAErrors: a ? a.errors : 0,
+    partBErrors: b ? b.errors : 0,
     // Doctors often look at how much slower the switching part is.
-    // Part B has fewer numbers than Part A, so compare time per circle.
-    switchCostRatio: Number(((b.timeMs / STAGES[3].count) / (a.timeMs / STAGES[1].count)).toFixed(2))
+    // Part 2 has fewer numbers than Part 1, so compare time per circle.
+    switchCostRatio: a && b
+      ? Number(((b.timeMs / STAGES[3].count) / (a.timeMs / STAGES[1].count)).toFixed(2))
+      : null,
+    stoppedAt: a && b ? null : STAGES[dots.stageIndex].name
   };
+  summary.band = dotsBand(summary);
+
+  // Shows a time in seconds, or a dash if that part was not finished.
+  function showTime(id, part) {
+    document.getElementById(id).textContent =
+      part ? (part.timeMs / 1000).toFixed(1) + " " + words.seconds : "–";
+  }
 
   showScreen("dots-done");
-  document.getElementById("dots-time-a").textContent = (a.timeMs / 1000).toFixed(1) + " " + words.seconds;
-  document.getElementById("dots-time-b").textContent = (b.timeMs / 1000).toFixed(1) + " " + words.seconds;
-  document.getElementById("dots-errors").textContent = a.errors + b.errors;
+  showResultSummary("dots", summary.band);
+  showTime("dots-time-a", a);
+  showTime("dots-time-b", b);
+  document.getElementById("dots-errors").textContent = summary.partAErrors + summary.partBErrors;
 
   const message = document.getElementById("dots-save-message");
   if (state.mode === "loggedIn") {

@@ -220,7 +220,15 @@ function summarise() {
 
 function finishClockTest() {
   clock.summary = summarise();
+
+  // Score the drawing (clock-score.js) and turn it into a band (results.js).
+  const scoring = scoreClock(clock.strokes);
+  clock.summary.score = scoring.score;
+  clock.summary.scoring = scoring;
+  clock.summary.band = clockBand(scoring.score);
+
   showScreen("clock-done");
+  showResultSummary("clock", clock.summary.band);
 
   const seconds = Math.round(clock.summary.totalTimeMs / 1000);
   document.getElementById("clock-time").textContent =

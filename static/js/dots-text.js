@@ -21,7 +21,8 @@ const DOTS_TEXT = {
     resultError: "Sorry, your result could not be saved. Please check your internet connection.",
     part1Time: "Part 1 time",
     part2Time: "Part 2 time",
-    mistakes: "Mistakes"
+    mistakes: "Mistakes",
+    stopTest: "I would like to stop"
   },
 
   ar: {
@@ -42,7 +43,8 @@ const DOTS_TEXT = {
     resultError: "عذراً، لم نتمكن من حفظ نتيجتك. يرجى التحقق من اتصالك بالإنترنت.",
     part1Time: "وقت الجزء الأول",
     part2Time: "وقت الجزء الثاني",
-    mistakes: "الأخطاء"
+    mistakes: "الأخطاء",
+    stopTest: "أريد التوقف"
   },
 
   hi: {
@@ -63,7 +65,8 @@ const DOTS_TEXT = {
     resultError: "माफ़ करें, आपका नतीजा सेव नहीं हो सका। कृपया अपना इंटरनेट कनेक्शन जाँचें।",
     part1Time: "भाग 1 का समय",
     part2Time: "भाग 2 का समय",
-    mistakes: "गलतियाँ"
+    mistakes: "गलतियाँ",
+    stopTest: "मैं रुकना चाहता/चाहती हूँ"
   },
 
   ur: {
@@ -84,7 +87,8 @@ const DOTS_TEXT = {
     resultError: "معذرت، آپ کا نتیجہ محفوظ نہیں ہو سکا۔ براہ کرم اپنا انٹرنیٹ کنکشن چیک کریں۔",
     part1Time: "حصہ 1 کا وقت",
     part2Time: "حصہ 2 کا وقت",
-    mistakes: "غلطیاں"
+    mistakes: "غلطیاں",
+    stopTest: "میں رکنا چاہتا/چاہتی ہوں"
   },
 
   ml: {
@@ -105,7 +109,8 @@ const DOTS_TEXT = {
     resultError: "ക്ഷമിക്കണം, നിങ്ങളുടെ ഫലം സേവ് ചെയ്യാനായില്ല. ഇന്റർനെറ്റ് കണക്ഷൻ പരിശോധിക്കുക.",
     part1Time: "ഭാഗം 1 സമയം",
     part2Time: "ഭാഗം 2 സമയം",
-    mistakes: "തെറ്റുകൾ"
+    mistakes: "തെറ്റുകൾ",
+    stopTest: "എനിക്ക് നിർത്തണം"
   },
 
   tl: {
@@ -126,7 +131,8 @@ const DOTS_TEXT = {
     resultError: "Paumanhin, hindi na-save ang iyong resulta. Pakitingnan ang iyong koneksyon sa internet.",
     part1Time: "Oras ng Bahagi 1",
     part2Time: "Oras ng Bahagi 2",
-    mistakes: "Mga mali"
+    mistakes: "Mga mali",
+    stopTest: "Gusto ko nang huminto"
   }
 };
 

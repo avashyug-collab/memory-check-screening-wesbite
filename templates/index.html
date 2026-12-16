@@ -362,15 +362,16 @@
     <h1 class="title" data-text="doneTitle">Thank you</h1>
 
     <p id="clock-save-message" class="lead"></p>
+    <p class="result-headline"></p>
     <p class="lead"><span data-text="doneTime">Time taken</span>: <strong id="clock-time"></strong></p>
 
     <canvas id="replay-canvas" class="draw-area small"></canvas>
 
     <div class="button-row">
       <button id="clock-replay" class="big-btn secondary" data-text="watchAgain">Watch your drawing again</button>
-      <button class="big-btn" data-go="tests" data-text="backToTests">Back to the tests</button>
+      <button class="big-btn secondary" data-go="tests" data-text="backToTests">Back to the tests</button>
     </div>
-    <p class="info-note" data-text="resultsSoon">A page explaining your result is coming soon.</p>
+    <button class="big-btn wide find-out-more">Find out more about what this means</button>
   </section>
 
 
@@ -420,12 +421,14 @@
   <section id="screen-dots-play" class="screen" hidden>
     <h1 id="dots-play-instruction" class="title draw-title" data-text="dotsPlayA">Tap the circles in order, starting with 1.</h1>
     <svg id="dots-board" class="draw-area dots-board" viewBox="0 0 100 100"></svg>
+    <button id="dots-stop" class="link-btn stop-btn" data-text="stopTest">I would like to stop</button>
   </section>
 
   <!-- Dots test: finished -->
   <section id="screen-dots-done" class="screen" hidden>
     <h1 class="title" data-text="doneTitle">Thank you</h1>
     <p id="dots-save-message" class="lead"></p>
+    <p class="result-headline"></p>
 
     <table class="skills dots-summary">
       <tbody>
@@ -435,8 +438,8 @@
       </tbody>
     </table>
 
-    <button class="big-btn wide" data-go="tests" data-text="backToTests">Back to the tests</button>
-    <p class="info-note" data-text="resultsSoon">A page explaining your result is coming soon.</p>
+    <button class="big-btn wide find-out-more">Find out more about what this means</button>
+    <button class="big-btn secondary wide back-btn" data-go="tests" data-text="backToTests">Back to the tests</button>
   </section>
 
 
@@ -508,6 +511,7 @@
   <section id="screen-memory-done" class="screen" hidden>
     <h1 class="title" data-text="doneTitle">Thank you</h1>
     <p id="memory-save-message" class="lead"></p>
+    <p class="result-headline"></p>
 
     <table class="skills dots-summary">
       <tbody>
@@ -516,8 +520,25 @@
       </tbody>
     </table>
 
+    <button class="big-btn wide find-out-more">Find out more about what this means</button>
+    <button class="big-btn secondary wide back-btn" data-go="tests" data-text="backToTests">Back to the tests</button>
+  </section>
+
+
+  <!-- ============================================================
+       RESULTS PAGE ("find out more")
+       Filled in by static/js/results.js using results-text.js
+       ============================================================ -->
+  <section id="screen-result" class="screen" hidden>
+    <div class="top-bar">
+      <button class="home-btn" data-go="home">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></svg>
+        <span data-text="home">Home</span>
+      </button>
+      <button class="link-btn" data-go="tests" data-text="backToTests">Back to the tests</button>
+    </div>
+    <div id="result-content" class="reading"></div>
     <button class="big-btn wide" data-go="tests" data-text="backToTests">Back to the tests</button>
-    <p class="info-note" data-text="resultsSoon">A page explaining your result is coming soon.</p>
   </section>
 
   <script src="{{ url_for('static', filename='js/translations.js') }}"></script>
@@ -525,7 +546,10 @@
   <script src="{{ url_for('static', filename='js/clock-text.js') }}"></script>
   <script src="{{ url_for('static', filename='js/dots-text.js') }}"></script>
   <script src="{{ url_for('static', filename='js/memory-text.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/results-text.js') }}"></script>
   <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/results.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/clock-score.js') }}"></script>
   <script src="{{ url_for('static', filename='js/clock-test.js') }}"></script>
   <script src="{{ url_for('static', filename='js/dots-test.js') }}"></script>
   <script src="{{ url_for('static', filename='js/pictures.js') }}"></script>

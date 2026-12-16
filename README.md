@@ -11,7 +11,8 @@ What works so far:
    - **Join-the-dots:** practice, then tap 1 to 15 in order, then numbers 1 to 8 switching between blue and orange. Every tap is timed.
    - **Picture memory:** learn five pictures, do an odd-one-out task, then find the five among 16. Scored out of 5.
    - **Clock drawing:** The person draws the clock face, then the hands. Every stroke is recorded with its timing, the drawing is replayed at the end, and for logged-in users it is saved through `/api/results`.
-5. **Learn more about the tests.** An overview page and one page per test, in all six languages.
+5. **Results.** Each test puts the result into band A, B or C and shows a "find out more" page with what it means and what to do next. The clock drawing is scored automatically (circle, numbers, hands) in `clock-score.js`. This is a first guess, not a doctor's score.
+6. **Learn more about the tests.** An overview page and one page per test, in all six languages.
 
 ## How to run it
 
@@ -50,7 +51,8 @@ The browser and Flask talk with JSON. For example, the login form in `static/js/
 ## Still to do
 
 - Send a code by text message before logging in, and remember the login with a Flask session.
-- Score the clock drawing and build the results page.
+- Have a doctor check the result text and the cut-off scores in `results.js`.
+- Compare the automatic clock score with scores given by a person.
 - A dashboard of past results for logged-in users.
 - Email results to guests who ask for them.
 - Have a native speaker check each translation.

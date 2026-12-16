@@ -506,3 +506,45 @@ html[lang="ur"] .draw-title { margin-bottom: 40px; }
 @media (max-width: 900px) {
   .picture-grid.five { grid-template-columns: repeat(3, 1fr); max-width: 560px; }
 }
+
+/* ---------- Results ---------- */
+
+.result-headline {
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 8px 0 20px;
+}
+
+.find-out-more { margin-top: 28px; }
+.back-btn { margin-top: 16px; }
+
+.stop-btn {
+  display: block;
+  margin: 20px auto 0;
+}
+
+.result-page { border-top: 8px solid var(--accent); padding-top: 8px; }
+.result-page.band-B { border-top-color: #d9a441; }
+.result-page.band-C { border-top-color: #c9774a; }
+
+.result-label {
+  text-align: center;
+  color: var(--muted);
+  margin: 16px 0 0;
+}
+
+.result-title { margin-top: 4px; }
+
+.important-box {
+  background: #eef2f8;
+  border-radius: var(--radius);
+  padding: 4px 24px 12px;
+  margin-top: 32px;
+}
+
+.emergency {
+  background: #f8dcd9;
+  border-radius: 10px;
+  padding: 14px 18px;
+}

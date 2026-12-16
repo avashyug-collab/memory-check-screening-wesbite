@@ -222,8 +222,10 @@ function finishMemoryTest() {
     recallTimeMs: Math.round(performance.now() - memory.recallStart),
     oddTaskErrors: memory.odd.reduce(function (sum, r) { return sum + r.errors; }, 0)
   };
+  summary.band = memoryBand(summary.score, summary.wrongPicks);
 
   showScreen("memory-done");
+  showResultSummary("memory", summary.band);
   document.getElementById("memory-score").textContent = correct.length + " / " + PICTURES_TO_LEARN;
   document.getElementById("memory-wrong").textContent = wrong.length;
 

@@ -63,7 +63,8 @@ function saveResult(testName, details, message, savedKey, errorKey) {
     body: JSON.stringify({
       user_id: state.userId,
       test: testName,
-      score: null, // TODO: scoring comes later
+      // The main number for this test, if it has one (clock: out of 3, memory: out of 5).
+      score: details.summary.score === undefined ? null : details.summary.score,
       details: JSON.stringify(details)
     })
   })
