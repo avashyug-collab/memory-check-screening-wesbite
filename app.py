@@ -20,7 +20,7 @@ DATABASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "memory_chec
 
 # Spoken instructions are saved here as MP3 files, so each one is only made once.
 AUDIO_FOLDER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "audio_cache")
-SPEECH_LANGUAGES = ["en", "ar", "hi", "ur", "ml", "tl"]
+SPEECH_LANGUAGES = ["en", "ar", "hi", "ur", "ml", "bn"]
 
 
 # ---------- Database ----------

@@ -523,106 +523,106 @@ const RESULTS_TEXT = {
     }
   },
 
-  tl: {
+  bn: {
     labels: {
-      findOutMore: "Alamin ang ibig sabihin nito",
-      yourResult: "Ang iyong resulta",
-      means: "Ano ang ibig sabihin nito",
-      other: "Iba pang bagay na maaaring makaapekto sa resultang ito",
-      next: "Ano ang puwede mong gawin",
-      doctor: "Kailan dapat kausapin ang doktor",
-      score: "Iskor"
+      findOutMore: "এর অর্থ কী, তা জানুন",
+      yourResult: "আপনার ফলাফল",
+      means: "এর অর্থ কী",
+      other: "আর যা এই ফলাফলকে প্রভাবিত করতে পারে",
+      next: "আপনি যা করতে পারেন",
+      doctor: "কখন ডাক্তারের সঙ্গে কথা বলবেন",
+      score: "স্কোর"
     },
     clock: {
       A: {
-        headline: "Mukhang kumpleto ang iyong orasan.",
-        means: "Ang pagguhit ng orasan ay gumagamit ng pagpaplano, memorya, atensyon at pagtantiya ng espasyo nang sabay-sabay. Tama ang paglalagay mo ng mga numero at ng mga kamay, na nagpapahiwatig na maayos na nagtulungan ang mga kakayahang ito ngayon.",
-        other: "Ang magandang resulta sa isang maikling pagsusulit ay hindi nangangahulugang wala nang dapat alalahanin. Kung ikaw o ang iyong pamilya ay may napansing pagbabago sa memorya, mahalaga pa rin iyon.",
-        next: ["Ipagpatuloy ang mabubuting gawi para sa iyong utak (tingnan ang mga payo sa ibaba).", "Kung may account ka, ulitin ang pagsusulit pagkalipas ng 6 hanggang 12 buwan para maikumpara.", "Subukan ang dalawa pang pagsusulit para sa mas buong larawan."],
-        doctor: "Kung ikaw o ang mga malapit sa iyo ay may napansing pagbabago sa memorya o sa araw-araw na buhay, magpatingin sa doktor, anuman ang resultang ito."
+        headline: "আপনার ঘড়িটি সম্পূর্ণ বলে মনে হচ্ছে।",
+        means: "ঘড়ি আঁকতে একসঙ্গে পরিকল্পনা, স্মৃতি, মনোযোগ এবং জায়গার আন্দাজ লাগে। আপনি সংখ্যা ও কাঁটাগুলো সঠিক জায়গায় বসিয়েছেন, যা থেকে বোঝা যায় আজ এই দক্ষতাগুলো ভালোভাবে একসঙ্গে কাজ করেছে।",
+        other: "একটি ছোট টেস্টে ভালো ফলাফল মানেই চিন্তার কিছু নেই, এমন নয়। আপনি বা আপনার পরিবার যদি স্মৃতিতে কোনো পরিবর্তন লক্ষ করে থাকেন, তবে তা এখনও গুরুত্বপূর্ণ।",
+        next: ["মস্তিষ্কের জন্য ভালো অভ্যাসগুলো চালিয়ে যান (নিচের পরামর্শগুলো দেখুন)।", "আপনার অ্যাকাউন্ট থাকলে, তুলনা করার জন্য ৬ থেকে ১২ মাস পরে আবার টেস্টটি দিন।", "আরও পূর্ণ ছবি পেতে বাকি দুটি টেস্টও দিয়ে দেখুন।"],
+        doctor: "আপনি বা আপনার কাছের মানুষেরা যদি স্মৃতি বা দৈনন্দিন জীবনে কোনো পরিবর্তন লক্ষ করেন, তবে এই ফলাফল যা-ই হোক, ডাক্তার দেখান।"
       },
       B: {
-        headline: "Kumpleto ang halos lahat ng iyong orasan.",
-        means: "May isang bahagi ng iyong orasan na hindi lubos na tama. Ang pinakakaraniwan ay ang mga kamay: maraming tao ang tumuturo sa 10 sa halip na sa 2 para sa \"alas-onse y diyes\". Karaniwan ang isang maliit na mali at kadalasan ay walang ibig sabihin.",
-        other: "Pagmamadali, pagod, malabong paningin, hindi pamilyar na tablet, o hindi madalas gumamit ng orasang may kamay.",
-        next: ["Tingnan muli ang iyong drowing para makita kung aling bahagi ang naiiba.", "Subukan ulit sa ibang araw kapag nakapagpahinga ka na.", "Subukan ang dalawa pang pagsusulit."],
-        doctor: "Kung pareho ulit ang resulta, o may napansin kang pagbabago sa memorya o sa mga pang-araw-araw na gawain, banggitin ito sa susunod mong check-up."
+        headline: "আপনার ঘড়ির বেশির ভাগই সম্পূর্ণ।",
+        means: "আপনার ঘড়ির একটি অংশ পুরোপুরি ঠিক হয়নি। সবচেয়ে বেশি হয় কাঁটার ক্ষেত্রে: \"এগারোটা বেজে দশ\" দেখাতে গিয়ে অনেকে 2-এর বদলে 10-এর দিকে কাঁটা রাখেন। একটি ছোট ভুল খুবই সাধারণ এবং সাধারণত এর বিশেষ কোনো অর্থ নেই।",
+        other: "তাড়াহুড়ো, ক্লান্তি, চোখে কম দেখা, অচেনা ট্যাবলেট, বা কাঁটাওয়ালা ঘড়ি নিয়মিত ব্যবহার না করা।",
+        next: ["কোন অংশটি আলাদা হয়েছে তা দেখতে আপনার আঁকাটি আবার দেখুন।", "বিশ্রাম নেওয়ার পর অন্য কোনো দিন আবার চেষ্টা করুন।", "বাকি দুটি টেস্টও দিয়ে দেখুন।"],
+        doctor: "আবারও একই ফলাফল এলে, অথবা স্মৃতি বা দৈনন্দিন কাজে কোনো পরিবর্তন লক্ষ করলে, পরের চেকআপে ডাক্তারকে জানান।"
       },
       C: {
-        headline: "Mas mahirap ang ilang bahagi ng orasan ngayon.",
-        means: "Ilang bahagi ng orasan ang naiiba sa inaasahan ng pagsusulit. Hindi ito nangangahulugang may problema. Pero makabubuting magpasuri nang maayos sa doktor, na makakakita ng buong larawan.",
-        other: "Problema sa paningin o sa kamay, pagod, stress, sakit, ilang gamot, kalungkutan, o kaunting karanasan sa tablet o sa orasang may kamay. Marami sa mga ito ay nagagamot.",
-        next: ["Magpa-appointment sa iyong family doctor at ipakita sa kanila ang resultang ito.", "Magsama ng kapamilya o kaibigan kung makatutulong iyon.", "Isulat ang anumang pagbabagong napansin mo, gaya ng pagkalimot sa mga appointment o pagkaligaw."],
-        doctor: "Sa lalong madaling panahon. Maraming sanhi ng problema sa memorya at pag-iisip ang nagagamot, at nakatutulong ang maagang pagsusuri."
+        headline: "আজ ঘড়ির কিছু অংশ বেশি কঠিন মনে হয়েছে।",
+        means: "ঘড়ির কয়েকটি অংশ টেস্টে যা আশা করা হয় তার থেকে আলাদা হয়েছে। এর মানে এই নয় যে কোনো সমস্যা আছে। তবে একজন ডাক্তারের কাছে ঠিকমতো পরীক্ষা করানো ভালো, যিনি পুরো বিষয়টি দেখতে পারবেন।",
+        other: "চোখ বা হাতের সমস্যা, ক্লান্তি, মানসিক চাপ, অসুস্থতা, কিছু ওষুধ, মন খারাপ, অথবা ট্যাবলেট বা কাঁটাওয়ালা ঘড়ির সঙ্গে কম পরিচয়। এগুলোর অনেকগুলোই চিকিৎসাযোগ্য।",
+        next: ["আপনার পারিবারিক ডাক্তারের সঙ্গে অ্যাপয়েন্টমেন্ট নিন এবং তাঁকে এই ফলাফলটি দেখান।", "সুবিধা হলে পরিবারের কাউকে বা কোনো বন্ধুকে সঙ্গে নিন।", "যে পরিবর্তনগুলো লক্ষ করেছেন, যেমন অ্যাপয়েন্টমেন্ট ভুলে যাওয়া বা পথ হারিয়ে ফেলা, সেগুলো লিখে রাখুন।"],
+        doctor: "যত তাড়াতাড়ি সম্ভব। স্মৃতি ও চিন্তার সমস্যার অনেক কারণই চিকিৎসাযোগ্য, এবং আগে পরীক্ষা করালে সুবিধা হয়।"
       }
     },
     memory: {
       A: {
-        headline: "Naalala mo ang lahat ng larawan.",
-        means: "Sinusuri ng pagsusulit na ito kung gaano mo kahusay matututunan ang isang bagong bagay at maaalala ito pagkalipas ng ilang minuto. Naalala mo silang lahat, na nagpapahiwatig na maayos ang ganitong uri ng memorya ngayon.",
-        other: "Hindi maipapakita ng isang maikling pagsusulit ang lahat. Mahalaga pa rin ang mga pagbabagong napapansin sa araw-araw na buhay.",
-        next: ["Panatilihing aktibo ang iyong utak: pagbabasa, mga palaisipan, pag-aaral ng bagong kasanayan, at pakikisama sa ibang tao.", "Kung may account ka, ulitin ang pagsusulit pagkalipas ng 6 hanggang 12 buwan."],
-        doctor: "Kung ikaw o ang iyong pamilya ay may napansing pagbabago sa memorya sa araw-araw na buhay, anuman ang resultang ito."
+        headline: "আপনার সব ছবিই মনে ছিল।",
+        means: "এই টেস্ট দেখে আপনি নতুন কিছু কতটা ভালোভাবে শিখতে পারেন এবং কয়েক মিনিট পরে তা মনে করতে পারেন। আপনার সবগুলোই মনে ছিল, যা থেকে বোঝা যায় আজ এই ধরনের স্মৃতি ভালোভাবে কাজ করছে।",
+        other: "একটি ছোট টেস্ট সবকিছু দেখাতে পারে না। দৈনন্দিন জীবনে লক্ষ করা পরিবর্তনগুলো এখনও গুরুত্বপূর্ণ।",
+        next: ["মস্তিষ্ককে সক্রিয় রাখুন: পড়া, ধাঁধা, নতুন দক্ষতা শেখা এবং মানুষের সঙ্গে সময় কাটানো।", "আপনার অ্যাকাউন্ট থাকলে, ৬ থেকে ১২ মাস পরে আবার টেস্টটি দিন।"],
+        doctor: "আপনি বা আপনার পরিবার যদি দৈনন্দিন জীবনে স্মৃতির কোনো পরিবর্তন লক্ষ করেন, তবে এই ফলাফল যা-ই হোক।"
       },
       B: {
-        headline: "Naalala mo ang karamihan sa mga larawan.",
-        means: "Naalala mo ang karamihan sa mga larawan, pero may isa o dalawang nakaligtaan, o may pinili kang hindi mo nakita. Karaniwan sa anumang edad ang makalimot ng ilang bagay, lalo na kapag may nakagagambala.",
-        other: "Kulang sa tulog, stress, pag-aalala, kalungkutan, pagkagambala habang tinatandaan ang mga larawan, o malabong paningin.",
-        next: ["Subukan ulit sa ibang araw sa tahimik na lugar, kapag nakapagpahinga ka na.", "Bigyang-pansin ang tulog, dahil nakadepende rito ang memorya.", "Subukan ang dalawa pang pagsusulit."],
-        doctor: "Kung pareho ulit ang resulta, o kung naaapektuhan na ng pagiging makakalimutin ang araw-araw na buhay, gaya ng hindi pagsipot sa appointment o paulit-ulit na pagtatanong."
+        headline: "আপনার বেশির ভাগ ছবিই মনে ছিল।",
+        means: "আপনার বেশির ভাগ ছবিই মনে ছিল, তবে একটি বা দুটি বাদ পড়েছে, অথবা এমন একটি বেছে নিয়েছেন যা দেখেননি। যেকোনো বয়সে কয়েকটি জিনিস ভুলে যাওয়া সাধারণ, বিশেষ করে মনোযোগ অন্যদিকে গেলে।",
+        other: "কম ঘুম, মানসিক চাপ, দুশ্চিন্তা, মন খারাপ, ছবিগুলো মনে রাখার সময় মনোযোগে ব্যাঘাত, অথবা চোখে কম দেখা।",
+        next: ["বিশ্রাম নেওয়ার পর অন্য কোনো দিন একটি শান্ত জায়গায় আবার চেষ্টা করুন।", "ঘুমের দিকে খেয়াল রাখুন, কারণ স্মৃতি এর ওপর নির্ভর করে।", "বাকি দুটি টেস্টও দিয়ে দেখুন।"],
+        doctor: "আবারও একই ফলাফল এলে, অথবা ভুলে যাওয়ার কারণে দৈনন্দিন জীবনে অসুবিধা হলে, যেমন অ্যাপয়েন্টমেন্ট বাদ পড়া বা একই প্রশ্ন বারবার করা।"
       },
       C: {
-        headline: "Mas mahirap tandaan ang mga larawan ngayon.",
-        means: "Mas kaunti ang naalala mong larawan kaysa sa karamihan ng tao sa pagsusulit na ito. Hindi ito nangangahulugang may problema, pero mainam na ipasuri nang maayos ang iyong memorya sa doktor.",
-        other: "Maraming nagagamot na bagay ang nakaaapekto sa memorya: kakulangan sa bitamina B12, problema sa thyroid, ilang gamot, depresyon, kulang sa tulog, problema sa pandinig, at impeksyon. Masusuri ito ng doktor.",
-        next: ["Magpa-appointment sa iyong family doctor at ipakita sa kanila ang resultang ito.", "Magsama ng taong kilalang-kilala ka, dahil maaaring may napansin silang pagbabago.", "Gumawa ng listahan ng iyong mga gamot para dalhin."],
-        doctor: "Sa lalong madaling panahon. Sa maagang pagsusuri, mabilis na matutuklasan ang anumang sanhing nagagamot."
+        headline: "আজ ছবিগুলো মনে রাখা বেশি কঠিন ছিল।",
+        means: "এই টেস্টে বেশির ভাগ মানুষের তুলনায় আপনার কম ছবি মনে ছিল। এর মানে এই নয় যে কোনো সমস্যা আছে, তবে একজন ডাক্তারকে দিয়ে আপনার স্মৃতি ঠিকমতো পরীক্ষা করানো ভালো।",
+        other: "অনেক চিকিৎসাযোগ্য বিষয় স্মৃতিকে প্রভাবিত করে: ভিটামিন B12-এর অভাব, থাইরয়েডের সমস্যা, কিছু ওষুধ, বিষণ্ণতা, কম ঘুম, শ্রবণ সমস্যা এবং সংক্রমণ। একজন ডাক্তার এগুলো পরীক্ষা করতে পারেন।",
+        next: ["আপনার পারিবারিক ডাক্তারের সঙ্গে অ্যাপয়েন্টমেন্ট নিন এবং তাঁকে এই ফলাফলটি দেখান।", "আপনাকে ভালোভাবে চেনেন এমন কাউকে সঙ্গে নিন, কারণ তিনি হয়তো কোনো পরিবর্তন লক্ষ করেছেন।", "সঙ্গে নেওয়ার জন্য আপনার ওষুধের একটি তালিকা তৈরি করুন।"],
+        doctor: "যত তাড়াতাড়ি সম্ভব। আগে পরীক্ষা করালে কোনো চিকিৎসাযোগ্য কারণ থাকলে তা দ্রুত ধরা পড়ে।"
       }
     },
     dots: {
       A: {
-        headline: "Maayos kang nakalipat sa pagitan ng mga tuldok.",
-        means: "Sinusuri ng pagsusulit na ito kung gaano ka kabilis maghanap, sumunod sa pagkakasunod-sunod, at lumipat sa pagitan ng dalawang patakaran. Natapos mo ang dalawang bahagi nang hindi gaanong bumabagal sa paglipat, na nagpapahiwatig na maayos ang mga kakayahang ito ngayon.",
-        other: "Hindi maipapakita ng isang maikling pagsusulit ang lahat. Mahalaga pa rin ang mga pagbabagong napapansin sa araw-araw na buhay.",
-        next: ["Manatiling aktibo ang katawan, isa ito sa pinakamabisang paraan para mapanatili ang bilis ng pag-iisip.", "Kung may account ka, ulitin ang pagsusulit pagkalipas ng 6 hanggang 12 buwan."],
-        doctor: "Kung ikaw o ang iyong pamilya ay may napansing pagbabago sa pag-iisip o sa araw-araw na buhay, anuman ang resultang ito."
+        headline: "আপনি বিন্দুগুলোর মধ্যে ভালোভাবে এগিয়েছেন।",
+        means: "এই টেস্ট দেখে আপনি কত দ্রুত খুঁজে নিতে পারেন, ক্রম মেনে চলতে পারেন এবং দুটি নিয়মের মধ্যে বদলাতে পারেন। আপনি বদলানোর সময় খুব বেশি ধীর না হয়ে দুটি অংশই শেষ করেছেন, যা থেকে বোঝা যায় আজ এই দক্ষতাগুলো ভালোভাবে কাজ করছে।",
+        other: "একটি ছোট টেস্ট সবকিছু দেখাতে পারে না। দৈনন্দিন জীবনে লক্ষ করা পরিবর্তনগুলো এখনও গুরুত্বপূর্ণ।",
+        next: ["শারীরিকভাবে সক্রিয় থাকুন, চিন্তার গতি ধরে রাখার এটি অন্যতম সেরা উপায়।", "আপনার অ্যাকাউন্ট থাকলে, ৬ থেকে ১২ মাস পরে আবার টেস্টটি দিন।"],
+        doctor: "আপনি বা আপনার পরিবার যদি চিন্তায় বা দৈনন্দিন জীবনে কোনো পরিবর্তন লক্ষ করেন, তবে এই ফলাফল যা-ই হোক।"
       },
       B: {
-        headline: "Mas natagalan ang pagpapalit ng kulay.",
-        means: "Mas natagalan nang husto ang bahaging may pagpapalit kaysa sa simpleng bahagi, o may ilang mali. Ang pagpapalit ang pinakamahirap na bahagi ng pagsusulit na ito para sa lahat, at bumabagal ito habang tumatanda.",
-        other: "Bago pa sa touchscreen, maliliit na bilog sa screen ng telepono, malabong paningin, matigas o masakit na kamay, pagod, o pagkagambala.",
-        next: ["Subukan ulit sa tablet, sa tahimik na lugar, kapag nakapagpahinga ka na.", "Subukan ang dalawa pang pagsusulit."],
-        doctor: "Kung pareho ulit ang resulta, o napansin mong mas mahirap nang magplano, mag-ayos o gumawa ng dalawang bagay nang sabay."
+        headline: "রং বদলাতে বেশি সময় লেগেছে।",
+        means: "রং বদলের অংশটিতে সাধারণ অংশের চেয়ে অনেক বেশি সময় লেগেছে, অথবা কয়েকটি ভুল হয়েছে। এই টেস্টে রং বদলানোই সবার জন্য সবচেয়ে কঠিন অংশ, এবং বয়স বাড়ার সঙ্গে এটি স্বাভাবিকভাবেই ধীর হয়।",
+        other: "টাচস্ক্রিনে নতুন হওয়া, ফোনের স্ক্রিনে ছোট বৃত্ত, চোখে কম দেখা, হাত শক্ত হয়ে যাওয়া বা ব্যথা, ক্লান্তি, অথবা মনোযোগে ব্যাঘাত।",
+        next: ["বিশ্রাম নেওয়ার পর একটি শান্ত জায়গায় ট্যাবলেটে আবার চেষ্টা করুন।", "বাকি দুটি টেস্টও দিয়ে দেখুন।"],
+        doctor: "আবারও একই ফলাফল এলে, অথবা পরিকল্পনা করা, গুছিয়ে রাখা বা একসঙ্গে দুটি কাজ করা আগের চেয়ে কঠিন মনে হলে।"
       },
       C: {
-        headline: "Mahirap tapusin ang bahaging may pagpapalit ngayon.",
-        means: "Mahirap tapusin ang Bahagi 2. Hindi ito nangangahulugang may problema, pero makabubuting humingi sa doktor ng pagsusuri sa mga kakayahan sa pag-iisip.",
-        other: "Problema sa paningin o sa kamay, hindi sanay sa tablet, color blindness, pagod, sakit, stress, o ilang gamot.",
-        next: ["Magpa-appointment sa iyong family doctor at ipakita sa kanila ang resultang ito.", "Isulat ang anumang hirap sa araw-araw, gaya ng paghawak ng pera, pagluluto, o pagsunod sa direksyon."],
-        doctor: "Sa lalong madaling panahon, lalo na kung mas mahirap na ang mga pang-araw-araw na gawain."
+        headline: "আজ রং বদলের অংশটি শেষ করা কঠিন ছিল।",
+        means: "অংশ ২ শেষ করা কঠিন ছিল। এর মানে এই নয় যে কোনো সমস্যা আছে, তবে একজন ডাক্তারকে দিয়ে চিন্তার দক্ষতা পরীক্ষা করানো ভালো।",
+        other: "চোখ বা হাতের সমস্যা, ট্যাবলেটে অভ্যস্ত না হওয়া, বর্ণান্ধতা, ক্লান্তি, অসুস্থতা, মানসিক চাপ, অথবা কিছু ওষুধ।",
+        next: ["আপনার পারিবারিক ডাক্তারের সঙ্গে অ্যাপয়েন্টমেন্ট নিন এবং তাঁকে এই ফলাফলটি দেখান।", "দৈনন্দিন যেকোনো অসুবিধা লিখে রাখুন, যেমন টাকাপয়সা সামলানো, রান্না করা বা পথনির্দেশ মেনে চলা।"],
+        doctor: "যত তাড়াতাড়ি সম্ভব, বিশেষ করে দৈনন্দিন কাজ যদি আগের চেয়ে কঠিন হয়ে থাকে।"
       }
     },
     shared: {
-      importantH: "Mahalagang malaman",
-      importantP: "Ang pagsusulit na ito ay mabilisang pagsusuri, hindi medikal na diyagnosis. Doktor lang ang makapagsasabi kung bakit maaaring nagbabago ang memorya o pag-iisip. Maraming sanhi ang nagagamot.",
-      brainH: "Pag-aalaga sa iyong utak",
-      brainIntro: "Ayon sa pananaliksik, maraming kaso ng paghina ng memorya ang konektado sa mga bagay na kayang baguhin ng tao. Nakatutulong ang mga gawing ito:",
+      importantH: "জেনে রাখা জরুরি",
+      importantP: "এই টেস্টটি একটি দ্রুত যাচাই, চিকিৎসাগত রোগনির্ণয় নয়। স্মৃতি বা চিন্তায় কেন পরিবর্তন হচ্ছে, তা কেবল একজন ডাক্তারই বলতে পারেন। অনেক কারণই চিকিৎসাযোগ্য।",
+      brainH: "মস্তিষ্কের যত্ন নেওয়া",
+      brainIntro: "গবেষণা বলছে, স্মৃতিশক্তি কমে যাওয়ার অনেক ক্ষেত্রই এমন বিষয়ের সঙ্গে যুক্ত যা মানুষ বদলাতে পারে। এই অভ্যাসগুলো সাহায্য করে:",
       brainTips: [
-        ["Kumilos araw-araw.", "Kasama ang paglalakad. Sikaping umabot ng mga 30 minuto sa karamihan ng araw."],
-        ["Alagaan ang iyong puso.", "Ipasuri at kontrolin ang presyon ng dugo, asukal sa dugo at kolesterol."],
-        ["Alagaan ang iyong pandinig at paningin.", "Gumamit ng hearing aid o salamin kung kailangan mo."],
-        ["Manatiling konektado.", "Makisama sa pamilya at mga kaibigan, at sumali sa mga grupo o aktibidad."],
-        ["Patuloy na matuto.", "Sumubok ng bagong kasanayan, wika, laro o libangan."],
-        ["Matulog nang maayos.", "Karamihan sa mga adulto ay nangangailangan ng 7 hanggang 8 oras."],
-        ["Iwasan ang paninigarilyo", "at bawasan ang alak."]
+        ["প্রতিদিন নড়াচড়া করুন।", "হাঁটাও এর মধ্যে পড়ে। বেশির ভাগ দিন প্রায় ৩০ মিনিটের লক্ষ্য রাখুন।"],
+        ["হৃদয়ের যত্ন নিন।", "রক্তচাপ, রক্তে শর্করা ও কোলেস্টেরল পরীক্ষা করান এবং নিয়ন্ত্রণে রাখুন।"],
+        ["শ্রবণ ও দৃষ্টির যত্ন নিন।", "প্রয়োজন হলে হিয়ারিং এইড বা চশমা ব্যবহার করুন।"],
+        ["মানুষের সঙ্গে যুক্ত থাকুন।", "পরিবার ও বন্ধুদের সঙ্গে সময় কাটান, এবং কোনো দল বা কার্যক্রমে যোগ দিন।"],
+        ["শিখতে থাকুন।", "নতুন দক্ষতা, ভাষা, খেলা বা শখ চেষ্টা করুন।"],
+        ["ভালোভাবে ঘুমান।", "বেশির ভাগ প্রাপ্তবয়স্কের ৭ থেকে ৮ ঘণ্টা ঘুম দরকার।"],
+        ["ধূমপান এড়িয়ে চলুন", "এবং মদ্যপান কমান।"]
       ],
-      urgentH: "Kailan dapat magpatingin agad sa doktor",
-      urgentIntro: "Anuman ang resulta ng iyong pagsusulit, magpatingin sa doktor kung mapansin mo ang:",
-      urgentList: ["Mga problema sa memorya na lumalala sa loob ng ilang linggo o buwan", "Pagkaligaw sa mga pamilyar na lugar", "Hirap sa mga pang-araw-araw na gawaing dati mong kaya, gaya ng pagbabayad ng bills o pagluluto", "Malalaking pagbabago sa mood o personalidad"],
-      emergencyBold: "Humingi agad ng emergency na tulong",
-      emergencyRest: "kung biglang dumating ang pagkalito, o kasabay nito ang panghihina ng isang bahagi ng katawan, pagkabulol sa pagsasalita o paglaylay ng mukha. Maaaring mga senyales ito ng stroke.",
-      familyH: "Para sa mga kapamilya",
-      familyP: "Kung tinutulungan mo ang ibang tao sa pagsusulit na ito, ikaw ang pinakanakakikilala sa kanila. Ang mga pagbabagong napansin mo sa araw-araw nilang buhay ay kasinghalaga ng anumang iskor. Ibahagi ang mga ito sa kanilang doktor."
+      urgentH: "কখন শিগগিরই ডাক্তার দেখাবেন",
+      urgentIntro: "আপনার টেস্টের ফলাফল যা-ই হোক, এগুলো লক্ষ করলে ডাক্তার দেখান:",
+      urgentList: ["কয়েক সপ্তাহ বা মাসের মধ্যে স্মৃতির সমস্যা বেড়ে যাওয়া", "চেনা জায়গায় পথ হারিয়ে ফেলা", "আগে যে দৈনন্দিন কাজ পারতেন, যেমন বিল দেওয়া বা রান্না করা, তাতে অসুবিধা হওয়া", "মেজাজ বা ব্যক্তিত্বে বড় পরিবর্তন"],
+      emergencyBold: "সঙ্গে সঙ্গে জরুরি সাহায্য নিন",
+      emergencyRest: "যদি হঠাৎ বিভ্রান্তি দেখা দেয়, অথবা তার সঙ্গে শরীরের এক পাশে দুর্বলতা, কথা জড়িয়ে যাওয়া বা মুখ ঝুলে পড়া দেখা দেয়। এগুলো স্ট্রোকের লক্ষণ হতে পারে।",
+      familyH: "পরিবারের সদস্যদের জন্য",
+      familyP: "আপনি যদি অন্য কাউকে এই টেস্টে সাহায্য করেন, তবে তাঁকে আপনিই সবচেয়ে ভালো চেনেন। তাঁর দৈনন্দিন জীবনে আপনি যে পরিবর্তনগুলো লক্ষ করেছেন, সেগুলো যেকোনো স্কোরের মতোই গুরুত্বপূর্ণ। সেগুলো তাঁর ডাক্তারকে জানান।"
     }
   }
 };

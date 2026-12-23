@@ -104,23 +104,23 @@ const TRANSLATIONS = {
     comingSoon: "ഈ ഭാഗം ഇതുവരെ തയ്യാറായിട്ടില്ല."
   },
 
-  tl: {
-    home: "Home",
-    changeLanguage: "Palitan ang wika",
-    loginHeading: "Paano mo gustong magpatuloy?",
-    quickLogin: "Mabilis na pag-login",
-    quickLoginNote: "Gamitin ang iyong email at numero ng telepono. Hindi kailangan ng password.",
-    email: "Email address",
-    phone: "Numero ng telepono",
-    continue: "Magpatuloy",
-    formError: "Pakilagay ang iyong email at numero ng telepono.",
-    guest: "Magpatuloy bilang bisita",
-    guestNote: "Kumuha ng test nang hindi sine-save ang iyong mga resulta.",
-    chooseTest: "Aling test ang gusto mong subukan?",
-    clockTest: "Ang test sa pagguhit ng orasan",
-    memoryTest: "Ang test sa pag-alala ng larawan",
-    dotsTest: "Ang test sa pagdugtong ng mga tuldok",
-    learnMore: "Alamin pa ang tungkol sa mga test",
-    comingSoon: "Hindi pa handa ang bahaging ito."
+  bn: {
+    home: "হোম",
+    changeLanguage: "ভাষা পরিবর্তন করুন",
+    loginHeading: "আপনি কীভাবে এগোতে চান?",
+    quickLogin: "দ্রুত লগইন",
+    quickLoginNote: "আপনার ইমেল ও ফোন নম্বর ব্যবহার করুন। কোনো পাসওয়ার্ড লাগবে না।",
+    email: "ইমেল ঠিকানা",
+    phone: "ফোন নম্বর",
+    continue: "এগিয়ে যান",
+    formError: "অনুগ্রহ করে আপনার ইমেল ও ফোন নম্বর লিখুন।",
+    guest: "অতিথি হিসেবে এগিয়ে যান",
+    guestNote: "ফলাফল সেভ না করেই একটি টেস্ট দিন।",
+    chooseTest: "আপনি কোন টেস্টটি দিতে চান?",
+    clockTest: "ঘড়ি আঁকার টেস্ট",
+    memoryTest: "ছবি মনে রাখার টেস্ট",
+    dotsTest: "বিন্দু জোড়ার টেস্ট",
+    learnMore: "টেস্টগুলো সম্পর্কে আরও জানুন",
+    comingSoon: "এই অংশটি এখনও তৈরি হয়নি।"
   }
 };

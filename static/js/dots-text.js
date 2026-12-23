@@ -113,26 +113,26 @@ const DOTS_TEXT = {
     stopTest: "എനിക്ക് നിർത്തണം"
   },
 
-  tl: {
-    dotsIntro: "Sa pagsusulit na ito, ita-tap mo ang mga bilog nang sunod-sunod, nang mabilis at maingat hangga't kaya mo.",
-    dotsIntroTip: "Kung maling bilog ang ma-tap mo, kikislap ito ng pula. Ayos lang iyon: hanapin ang tama at magpatuloy.",
-    practice: "Pagsasanay",
-    part1: "Bahagi 1",
-    part2: "Bahagi 2",
-    dotsPracticeAText: "Una, isang maikling pagsasanay. I-tap ang mga bilog nang sunod-sunod: 1, 2, 3, 4, 5.",
-    dotsPartAText: "Magaling. Ngayon, gawin ulit ito na may mas maraming bilog. I-tap ang 1, tapos 2, tapos 3 at iba pa, nang pinakamabilis na kaya mo.",
-    dotsPracticeBText: "Ngayon, dalawang beses lalabas ang bawat numero, isang asul at isang kahel. I-tap ang mga numero nang sunod-sunod, pero magpalit ng kulay bawat beses: asul 1, kahel 2, asul 3.",
-    dotsPartBText: "Magaling. Ngayon, gawin ulit ito na may mas maraming bilog, nagpapalit ng kulay bawat beses, nang pinakamabilis na kaya mo.",
-    dotsPlayA: "I-tap ang mga bilog nang sunod-sunod, simula sa 1.",
-    dotsPlayB: "Magpalit ng kulay bawat beses: asul 1, kahel 2, asul 3…",
-    ready: "Handa na ako",
-    resultSaved: "Na-save na ang iyong resulta sa iyong account.",
-    resultGuest: "Gumagamit ka ng site bilang bisita, kaya hindi na-save ang iyong resulta.",
-    resultError: "Paumanhin, hindi na-save ang iyong resulta. Pakitingnan ang iyong koneksyon sa internet.",
-    part1Time: "Oras ng Bahagi 1",
-    part2Time: "Oras ng Bahagi 2",
-    mistakes: "Mga mali",
-    stopTest: "Gusto ko nang huminto"
+  bn: {
+    dotsIntro: "এই টেস্টে আপনি যত দ্রুত ও যত্ন নিয়ে পারেন, ক্রম অনুযায়ী বৃত্তগুলোতে ট্যাপ করবেন।",
+    dotsIntroTip: "ভুল বৃত্তে ট্যাপ করলে সেটি লাল হয়ে জ্বলে উঠবে। তাতে কোনো সমস্যা নেই: সঠিকটি খুঁজে নিয়ে এগিয়ে যান।",
+    practice: "অনুশীলন",
+    part1: "অংশ ১",
+    part2: "অংশ ২",
+    dotsPracticeAText: "প্রথমে একটি ছোট অনুশীলন। ক্রম অনুযায়ী বৃত্তগুলোতে ট্যাপ করুন: 1, 2, 3, 4, 5।",
+    dotsPartAText: "খুব ভালো। এবার আরও বেশি বৃত্ত নিয়ে আবার করুন। যত দ্রুত পারেন 1, তারপর 2, তারপর 3, এভাবে ট্যাপ করুন।",
+    dotsPracticeBText: "এবার প্রতিটি সংখ্যা দুবার আসবে, একটি নীল আর একটি কমলা। ক্রম অনুযায়ী সংখ্যাগুলোতে ট্যাপ করুন, কিন্তু প্রতিবার রং বদলান: নীল 1, কমলা 2, নীল 3।",
+    dotsPartBText: "খুব ভালো। এবার আরও বেশি বৃত্ত নিয়ে আবার করুন, প্রতিবার রং বদলে, যত দ্রুত পারেন।",
+    dotsPlayA: "1 থেকে শুরু করে ক্রম অনুযায়ী বৃত্তগুলোতে ট্যাপ করুন।",
+    dotsPlayB: "প্রতিবার রং বদলান: নীল 1, কমলা 2, নীল 3…",
+    ready: "আমি প্রস্তুত",
+    resultSaved: "আপনার ফলাফল আপনার অ্যাকাউন্টে সেভ হয়েছে।",
+    resultGuest: "আপনি অতিথি হিসেবে সাইটটি ব্যবহার করছেন, তাই আপনার ফলাফল সেভ হয়নি।",
+    resultError: "দুঃখিত, আপনার ফলাফল সেভ করা যায়নি। অনুগ্রহ করে ইন্টারনেট সংযোগ দেখে নিন।",
+    part1Time: "অংশ ১-এর সময়",
+    part2Time: "অংশ ২-এর সময়",
+    mistakes: "ভুল",
+    stopTest: "আমি থামতে চাই"
   }
 };
 

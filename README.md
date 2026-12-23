@@ -60,6 +60,6 @@ The browser and Flask talk with JSON. For example, the login form in `static/js/
 - Email results to guests who ask for them.
 - Have a native speaker check each translation.
 
-Languages: English, Arabic, Hindi, Urdu, Malayalam and Tagalog.
+Languages: English, Arabic, Hindi, Urdu, Malayalam and Bengali.
 
 This is a screening aid, not a medical diagnosis.

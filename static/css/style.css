@@ -10,7 +10,7 @@
   --border: #d9d3c7;
   --error: #a3261d;
   --radius: 14px;
-  --font: "Atkinson Hyperlegible", "Noto Sans Arabic", "Noto Sans Devanagari", "Noto Sans Malayalam", system-ui, sans-serif;
+  --font: "Atkinson Hyperlegible", "Noto Sans Arabic", "Noto Sans Devanagari", "Noto Sans Malayalam", "Noto Sans Bengali", system-ui, sans-serif;
 }
 
 * { box-sizing: border-box; }

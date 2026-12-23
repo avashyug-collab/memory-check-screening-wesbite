@@ -63,10 +63,8 @@ let currentAudio = null;
 
 function findVoice(code) {
   if (!window.speechSynthesis) return null;
-  // Tagalog voices are usually labelled "fil" (Filipino).
-  const prefixes = code === "tl" ? ["fil", "tl"] : [code];
   return window.speechSynthesis.getVoices().find(function (v) {
-    return prefixes.some(function (p) { return v.lang.toLowerCase().startsWith(p); });
+    return v.lang.toLowerCase().startsWith(code);
   });
 }
 

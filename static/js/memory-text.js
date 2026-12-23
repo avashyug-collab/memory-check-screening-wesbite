@@ -83,20 +83,20 @@ const MEMORY_TEXT = {
     wrongPicks: "തിരഞ്ഞെടുത്ത മറ്റ് ചിത്രങ്ങൾ"
   },
 
-  tl: {
-    memoryIntro: "Sa pagsusulit na ito, titingin ka sa ilang larawan at susubukang tandaan ang mga ito.",
-    memoryIntroTip: "Walang mga panlilinlang na tanong. Gawin mo lang ang makakaya mo.",
-    learnTitle: "Tandaan ang limang larawang ito",
-    learnText: "I-tap ang bawat larawan habang tinitingnan mo ito. Subukang tandaan ang mga ito, dahil itatanong namin ang tungkol sa mga ito mamaya.",
-    lookedAll: "Natingnan ko na lahat",
-    oddTitle: "Isang ibang maikling gawain",
-    oddText: "Sa bawat grupo, may isang hugis na iba sa iba. I-tap ang naiibang hugis nang pinakamabilis na kaya mo.",
-    oddPlay: "I-tap ang hugis na naiiba.",
-    recallTitle: "Ngayon, ang mga larawan",
-    recallText: "Naaalala mo ba ang limang larawan mula sa simula? Sa susunod na screen, i-tap ang bawat larawang nakita mo, tapos i-tap ang \"Tapos na ako\".",
-    recallPlay: "I-tap ang mga larawang nakita mo kanina.",
-    rememberedLabel: "Mga larawang naalala",
-    wrongPicks: "Ibang larawang napili"
+  bn: {
+    memoryIntro: "এই টেস্টে আপনি কয়েকটি ছবি দেখবেন এবং সেগুলো মনে রাখার চেষ্টা করবেন।",
+    memoryIntroTip: "কোনো কৌশলী প্রশ্ন নেই। শুধু আপনার সাধ্যমতো চেষ্টা করুন।",
+    learnTitle: "এই পাঁচটি ছবি মনে রাখুন",
+    learnText: "প্রতিটি ছবি দেখার সময় সেটিতে ট্যাপ করুন। এগুলো মনে রাখার চেষ্টা করুন, কারণ পরে আমরা এগুলো নিয়ে জিজ্ঞেস করব।",
+    lookedAll: "আমি সবগুলো দেখেছি",
+    oddTitle: "একটি আলাদা ছোট কাজ",
+    oddText: "প্রতিটি দলে একটি আকৃতি বাকিগুলো থেকে আলাদা। যত দ্রুত পারেন আলাদা আকৃতিটিতে ট্যাপ করুন।",
+    oddPlay: "যে আকৃতিটি আলাদা, সেটিতে ট্যাপ করুন।",
+    recallTitle: "এবার ছবিগুলো",
+    recallText: "শুরুর পাঁচটি ছবি কি আপনার মনে আছে? পরের স্ক্রিনে, আপনি যে ছবিগুলো দেখেছিলেন সেগুলোতে ট্যাপ করুন, তারপর \"আমার শেষ হয়েছে\" ট্যাপ করুন।",
+    recallPlay: "আগে যে ছবিগুলো দেখেছিলেন সেগুলোতে ট্যাপ করুন।",
+    rememberedLabel: "মনে থাকা ছবি",
+    wrongPicks: "বেছে নেওয়া অন্য ছবি"
   }
 };
 
