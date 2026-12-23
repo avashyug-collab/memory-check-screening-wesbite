@@ -44,20 +44,13 @@ function startMemoryTest() {
   showScreen("memory-intro");
 }
 
+// Reads the instructions out loud (speakKeys is in app.js).
 document.getElementById("memory-listen").addEventListener("click", function () {
-  const words = TRANSLATIONS[state.language || "en"];
-  const speech = new SpeechSynthesisUtterance(
-    [words.memoryIntro, words.memoryStep1, words.memoryStep2, words.memoryStep3, words.memoryIntroTip].join(" ")
-  );
-  const voices = { en: "en-GB", ar: "ar-SA", hi: "hi-IN", ur: "ur-PK", ml: "ml-IN", tl: "fil-PH" };
-  speech.lang = voices[state.language] || "en-GB";
-  speech.rate = 0.9;
-  window.speechSynthesis.cancel();
-  window.speechSynthesis.speak(speech);
+  speakKeys(["memoryIntro", "memoryStep1", "memoryStep2", "memoryStep3", "memoryIntroTip"]);
 });
 
 document.getElementById("memory-start").addEventListener("click", function () {
-  window.speechSynthesis.cancel();
+  stopSpeaking();
   startLearning();
 });
 

@@ -28,6 +28,8 @@ python app.py
 
 Then open http://127.0.0.1:5000 in Chrome. Opening `index.html` directly no longer works, because Flask now sends the page.
 
+The "Listen to the instructions" buttons use a voice built into the browser when there is one. For other languages, Flask makes an MP3 with gTTS (this needs the internet the first time) and keeps it in `audio_cache/`.
+
 The first run creates `memory_check.db`, a SQLite database. It is in `.gitignore` because it holds people's details.
 
 ## How it fits together
@@ -47,6 +49,7 @@ The browser and Flask talk with JSON. For example, the login form in `static/js/
 | `/` | Sends the website |
 | `/api/login` (POST) | Saves a new user, or finds an existing one |
 | `/api/results` (POST) | Saves a test result. All three tests use it. |
+| `/api/speak` (GET) | Turns instruction text into an MP3 in any of the six languages |
 
 ## Still to do
 

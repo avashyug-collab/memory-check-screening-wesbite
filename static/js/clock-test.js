@@ -85,21 +85,13 @@ function startClockTest() {
   showScreen("clock-intro");
 }
 
+// Reads the instructions out loud (speakKeys is in app.js).
 document.getElementById("clock-listen").addEventListener("click", function () {
-  // The browser reads the instructions out loud. Not every language has a voice on every device.
-  const words = TRANSLATIONS[state.language || "en"];
-  const speech = new SpeechSynthesisUtterance(
-    [words.clockIntro, words.clockIntroStep1, words.clockIntroStep2].join(" ")
-  );
-  const voices = { en: "en-GB", ar: "ar-SA", hi: "hi-IN", ur: "ur-PK", ml: "ml-IN", tl: "fil-PH" };
-  speech.lang = voices[state.language] || "en-GB";
-  speech.rate = 0.9;
-  window.speechSynthesis.cancel();
-  window.speechSynthesis.speak(speech);
+  speakKeys(["clockIntro", "clockIntroStep1", "clockIntroStep2"]);
 });
 
 document.getElementById("clock-start").addEventListener("click", function () {
-  window.speechSynthesis.cancel();
+  stopSpeaking();
   resetDrawing();
   showScreen("clock-draw");
   sizeCanvas(canvas); // must happen after the screen is visible, or the size is 0

@@ -54,6 +54,56 @@ function setText(el, key) {
   el.textContent = TRANSLATIONS[state.language || "en"][key];
 }
 
+// ---------- Reading instructions out loud ----------
+// First we try a voice built into the browser. Most computers only have English
+// (and maybe one or two others), so if there is no voice for the chosen language
+// we ask Flask for an MP3 instead (the /api/speak route in app.py).
+
+let currentAudio = null;
+
+function findVoice(code) {
+  if (!window.speechSynthesis) return null;
+  // Tagalog voices are usually labelled "fil" (Filipino).
+  const prefixes = code === "tl" ? ["fil", "tl"] : [code];
+  return window.speechSynthesis.getVoices().find(function (v) {
+    return prefixes.some(function (p) { return v.lang.toLowerCase().startsWith(p); });
+  });
+}
+
+function stopSpeaking() {
+  if (window.speechSynthesis) window.speechSynthesis.cancel();
+  if (currentAudio) {
+    currentAudio.pause();
+    currentAudio = null;
+  }
+}
+
+// Reads out the text of these data-text keys, one after another.
+function speakKeys(keys) {
+  const code = state.language || "en";
+  const words = TRANSLATIONS[code];
+  const text = keys.map(function (k) { return words[k]; }).join(" ");
+
+  stopSpeaking();
+
+  const voice = findVoice(code);
+  if (voice) {
+    const speech = new SpeechSynthesisUtterance(text);
+    speech.voice = voice;
+    speech.lang = voice.lang;
+    speech.rate = 0.9;
+    window.speechSynthesis.speak(speech);
+  } else {
+    currentAudio = new Audio("/api/speak?lang=" + code + "&text=" + encodeURIComponent(text));
+    currentAudio.play().catch(function () {
+      // No sound available (for example, no internet). The words are still on the screen.
+    });
+  }
+}
+
+// Some browsers load their voices a moment after the page opens.
+if (window.speechSynthesis) window.speechSynthesis.getVoices();
+
 // Sends a finished test to Flask (the /api/results route in app.py)
 // and shows whether it worked in "message".
 function saveResult(testName, details, message, savedKey, errorKey) {

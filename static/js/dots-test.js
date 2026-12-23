@@ -40,20 +40,13 @@ function startDotsTest() {
   showScreen("dots-intro");
 }
 
+// Reads the instructions out loud (speakKeys is in app.js).
 document.getElementById("dots-listen").addEventListener("click", function () {
-  const words = TRANSLATIONS[state.language || "en"];
-  const speech = new SpeechSynthesisUtterance(
-    [words.dotsIntro, words.dotsStep1, words.dotsStep2, words.dotsStep3, words.dotsIntroTip].join(" ")
-  );
-  const voices = { en: "en-GB", ar: "ar-SA", hi: "hi-IN", ur: "ur-PK", ml: "ml-IN", tl: "fil-PH" };
-  speech.lang = voices[state.language] || "en-GB";
-  speech.rate = 0.9;
-  window.speechSynthesis.cancel();
-  window.speechSynthesis.speak(speech);
+  speakKeys(["dotsIntro", "dotsStep1", "dotsStep2", "dotsStep3", "dotsIntroTip"]);
 });
 
 document.getElementById("dots-start").addEventListener("click", function () {
-  window.speechSynthesis.cancel();
+  stopSpeaking();
   dots.stageIndex = 0;
   dots.results = {};
   showStageMessage();

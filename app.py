@@ -7,15 +7,21 @@
 # This file is the backend: it sends the page to the browser and
 # saves things in the database when the browser asks it to.
 
+import hashlib
 import os
 import sqlite3
 from datetime import datetime
 
-from flask import Flask, g, jsonify, render_template, request
+from flask import Flask, g, jsonify, render_template, request, send_file
+from gtts import gTTS
 
 app = Flask(__name__)
 # The database file sits next to this file, wherever you run it from.
 DATABASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "memory_check.db")
+
+# Spoken instructions are saved here as MP3 files, so each one is only made once.
+AUDIO_FOLDER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "audio_cache")
+SPEECH_LANGUAGES = ["en", "ar", "hi", "ur", "ml", "tl"]
 
 
 # ---------- Database ----------
@@ -110,6 +116,35 @@ def save_result():
     )
     db.commit()
     return jsonify({"ok": True})
+
+
+@app.route("/api/speak")
+def speak():
+    # Turns text into speech for languages the browser has no voice for.
+    # Example: /api/speak?lang=ml&text=...
+    language = request.args.get("lang", "en")
+    text = request.args.get("text", "").strip()
+
+    if language not in SPEECH_LANGUAGES or not text or len(text) > 2000:
+        return jsonify({"ok": False, "error": "Unknown language or bad text"}), 400
+
+    # The same text always gets the same file name, so we can reuse it next time.
+    name = hashlib.sha1((language + text).encode("utf-8")).hexdigest() + ".mp3"
+    path = os.path.join(AUDIO_FOLDER, name)
+
+    if not os.path.exists(path):
+        os.makedirs(AUDIO_FOLDER, exist_ok=True)
+        temp_path = path + ".part"
+        try:
+            # gTTS uses Google Translate's voices, so it needs the internet the first time.
+            gTTS(text=text, lang=language).save(temp_path)
+            os.replace(temp_path, path)  # only keep the file once it is complete
+        except Exception:
+            if os.path.exists(temp_path):
+                os.remove(temp_path)
+            return jsonify({"ok": False, "error": "Could not make the audio"}), 503
+
+    return send_file(path, mimetype="audio/mpeg")
 
 
 if __name__ == "__main__":
