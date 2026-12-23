@@ -228,7 +228,8 @@ function finishClockTest() {
   clock.summary.band = clockBand(scoring.score);
 
   showScreen("clock-done");
-  showResultSummary("clock", clock.summary.band);
+  showResultSummary("clock", clock.summary.band, scoring.score + " / 3");
+  showClockScore(scoring);
 
   const seconds = Math.round(clock.summary.totalTimeMs / 1000);
   document.getElementById("clock-time").textContent =
@@ -242,6 +243,18 @@ function finishClockTest() {
   }
 
   replayDrawing();
+}
+
+// Fills in the score table: the total, then a tick or a cross for each part.
+function showClockScore(scoring) {
+  const words = TRANSLATIONS[state.language || "en"];
+  document.getElementById("clock-score").textContent = scoring.score + " / 3";
+
+  [["circle", scoring.circleOk], ["numbers", scoring.numbersOk], ["hands", scoring.handsOk]].forEach(function (part) {
+    const cell = document.getElementById("clock-part-" + part[0]);
+    cell.textContent = part[1] ? "✓ " + words.partOk : "✗ " + words.partNotOk;
+    cell.className = part[1] ? "part-ok" : "part-not-ok";
+  });
 }
 
 // Sends the drawing to Flask. saveResult is in app.js.

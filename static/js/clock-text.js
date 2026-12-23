@@ -24,6 +24,12 @@ const CLOCK_TEXT = {
     seconds: "seconds",
     watchAgain: "Watch your drawing again",
     backToTests: "Back to the tests",
+    score: "Score",
+    partCircle: "The circle",
+    partNumbers: "The numbers",
+    partHands: "The hands",
+    partOk: "Correct",
+    partNotOk: "Not quite right",
     resultsSoon: "A page explaining your result is coming soon."
   },
 
@@ -48,6 +54,12 @@ const CLOCK_TEXT = {
     seconds: "ثانية",
     watchAgain: "شاهد رسمتك مرة أخرى",
     backToTests: "العودة إلى الاختبارات",
+    score: "النتيجة",
+    partCircle: "الدائرة",
+    partNumbers: "الأرقام",
+    partHands: "العقارب",
+    partOk: "صحيح",
+    partNotOk: "ليس صحيحاً تماماً",
     resultsSoon: "صفحة تشرح نتيجتك ستتوفر قريباً."
   },
 
@@ -72,6 +84,12 @@ const CLOCK_TEXT = {
     seconds: "सेकंड",
     watchAgain: "अपनी ड्रॉइंग फिर से देखें",
     backToTests: "टेस्ट पर वापस जाएँ",
+    score: "स्कोर",
+    partCircle: "गोला",
+    partNumbers: "अंक",
+    partHands: "सुइयाँ",
+    partOk: "सही",
+    partNotOk: "पूरी तरह सही नहीं",
     resultsSoon: "आपके नतीजे को समझाने वाला पेज जल्द आ रहा है।"
   },
 
@@ -96,6 +114,12 @@ const CLOCK_TEXT = {
     seconds: "سیکنڈ",
     watchAgain: "اپنی ڈرائنگ دوبارہ دیکھیں",
     backToTests: "ٹیسٹ پر واپس جائیں",
+    score: "اسکور",
+    partCircle: "دائرہ",
+    partNumbers: "نمبر",
+    partHands: "سوئیاں",
+    partOk: "درست",
+    partNotOk: "پوری طرح درست نہیں",
     resultsSoon: "آپ کے نتیجے کی وضاحت کرنے والا صفحہ جلد آ رہا ہے۔"
   },
 
@@ -120,6 +144,12 @@ const CLOCK_TEXT = {
     seconds: "സെക്കൻഡ്",
     watchAgain: "നിങ്ങളുടെ ചിത്രം വീണ്ടും കാണുക",
     backToTests: "ടെസ്റ്റുകളിലേക്ക് മടങ്ങുക",
+    score: "സ്കോർ",
+    partCircle: "വൃത്തം",
+    partNumbers: "അക്കങ്ങൾ",
+    partHands: "സൂചികൾ",
+    partOk: "ശരി",
+    partNotOk: "പൂർണ്ണമായി ശരിയല്ല",
     resultsSoon: "നിങ്ങളുടെ ഫലം വിശദീകരിക്കുന്ന പേജ് ഉടൻ വരുന്നു."
   },
 
@@ -144,6 +174,12 @@ const CLOCK_TEXT = {
     seconds: "segundo",
     watchAgain: "Panoorin ulit ang iyong drowing",
     backToTests: "Bumalik sa mga pagsusulit",
+    score: "Iskor",
+    partCircle: "Ang bilog",
+    partNumbers: "Ang mga numero",
+    partHands: "Ang mga kamay",
+    partOk: "Tama",
+    partNotOk: "Hindi lubos na tama",
     resultsSoon: "Malapit nang dumating ang pahinang nagpapaliwanag ng iyong resulta."
   }
 };

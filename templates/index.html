@@ -363,7 +363,16 @@
 
     <p id="clock-save-message" class="lead"></p>
     <p class="result-headline"></p>
-    <p class="lead"><span data-text="doneTime">Time taken</span>: <strong id="clock-time"></strong></p>
+
+    <table class="skills dots-summary">
+      <tbody>
+        <tr><td data-text="score">Score</td><td id="clock-score"></td></tr>
+        <tr><td data-text="partCircle">The circle</td><td id="clock-part-circle"></td></tr>
+        <tr><td data-text="partNumbers">The numbers</td><td id="clock-part-numbers"></td></tr>
+        <tr><td data-text="partHands">The hands</td><td id="clock-part-hands"></td></tr>
+        <tr><td data-text="doneTime">Time taken</td><td id="clock-time"></td></tr>
+      </tbody>
+    </table>
 
     <canvas id="replay-canvas" class="draw-area small"></canvas>
 
@@ -515,6 +524,7 @@
 
     <table class="skills dots-summary">
       <tbody>
+        <tr><td data-text="score">Score</td><td id="memory-score-main"></td></tr>
         <tr><td data-text="rememberedLabel">Pictures remembered</td><td id="memory-score"></td></tr>
         <tr><td data-text="wrongPicks">Other pictures chosen</td><td id="memory-wrong"></td></tr>
       </tbody>

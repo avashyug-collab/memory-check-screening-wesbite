@@ -34,7 +34,8 @@ function dotsBand(summary) {
 // ---------- On the "Thank you" screens ----------
 
 // Shows the one-line headline and the "find out more" button for a test.
-function showResultSummary(test, band) {
+// scoreText (like "2 / 3") is shown on the results page; leave it out if the test has no single score.
+function showResultSummary(test, band, scoreText) {
   const words = RESULTS_TEXT[state.language || "en"];
   const done = document.getElementById("screen-" + test + "-done");
 
@@ -42,7 +43,7 @@ function showResultSummary(test, band) {
 
   const btn = done.querySelector(".find-out-more");
   btn.textContent = words.labels.findOutMore;
-  btn.onclick = function () { showResultPage(test, band); };
+  btn.onclick = function () { showResultPage(test, band, scoreText); };
 }
 
 // ---------- The "find out more" page ----------
@@ -61,7 +62,7 @@ function makeList(items) {
   return ul;
 }
 
-function showResultPage(test, band) {
+function showResultPage(test, band, scoreText) {
   const words = RESULTS_TEXT[state.language || "en"];
   const result = words[test][band];
   const shared = words.shared;
@@ -73,6 +74,9 @@ function showResultPage(test, band) {
 
   page.appendChild(make("p", words.labels.yourResult, "result-label"));
   page.appendChild(make("h1", result.headline, "title result-title"));
+  if (scoreText) {
+    page.appendChild(make("p", words.labels.score + ": " + scoreText, "result-score"));
+  }
 
   page.appendChild(make("h2", words.labels.means));
   page.appendChild(make("p", result.means));

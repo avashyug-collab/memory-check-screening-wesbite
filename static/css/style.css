@@ -424,7 +424,7 @@ table.skills tr:last-child td { border-bottom: none; }
 
 #dots-lines line { stroke: var(--text); stroke-width: 0.7; stroke-linecap: round; opacity: 0.6; }
 
-.dots-summary { max-width: 420px; margin: 0 auto; }
+.dots-summary { max-width: 420px; margin: 0 auto 28px; }
 .dots-summary td:last-child { font-weight: 700; text-align: end; }
 
 /* ---------- Picture memory ---------- */
@@ -547,4 +547,14 @@ html[lang="ur"] .draw-title { margin-bottom: 40px; }
   background: #f8dcd9;
   border-radius: 10px;
   padding: 14px 18px;
+}
+
+.part-ok { color: #2e6b3a; }
+.part-not-ok { color: #9a5a1e; }
+
+.result-score {
+  text-align: center;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: -24px 0 8px;
 }

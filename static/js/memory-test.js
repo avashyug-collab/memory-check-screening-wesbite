@@ -225,7 +225,8 @@ function finishMemoryTest() {
   summary.band = memoryBand(summary.score, summary.wrongPicks);
 
   showScreen("memory-done");
-  showResultSummary("memory", summary.band);
+  showResultSummary("memory", summary.band, correct.length + " / " + PICTURES_TO_LEARN);
+  document.getElementById("memory-score-main").textContent = correct.length + " / " + PICTURES_TO_LEARN;
   document.getElementById("memory-score").textContent = correct.length + " / " + PICTURES_TO_LEARN;
   document.getElementById("memory-wrong").textContent = wrong.length;
 
