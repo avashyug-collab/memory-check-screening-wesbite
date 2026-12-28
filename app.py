@@ -148,6 +148,9 @@ def speak():
     return send_file(path, mimetype="audio/mpeg")
 
 
+# Make the tables when the file loads. This runs both on your laptop and on
+# PythonAnywhere (which never runs the "if __name__" part below).
+create_tables()
+
 if __name__ == "__main__":
-    create_tables()
     app.run(debug=True)
